@@ -10,7 +10,7 @@
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/png" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
 </head>
 
 <body>
@@ -59,7 +59,9 @@
                 </a>
             </div>
 
-            <a href="Resume_Utkarsh.pdf" class="btn primary-btn" download style="margin-top: 3rem;">Download Resume</a>
+            <a href="Utkarsh_Srivastav_Resume_MCA.pdf" target="_blank" download="Utkarsh_Srivastav_Resume_MCA.pdf" class="btn download-cv-btn home-cv-btn" title="Download Utkarsh Srivastav MCA Resume">
+                <i class='bx bx-download'></i> Download CV
+            </a>
         </div>
     </section>
 
@@ -69,41 +71,107 @@
         <div class="about-container">
             <div class="about-main">
                 <div class="about-img-box">
-                    <img src="Utkarsh Image.png" alt="Utkarsh Srivastav" class="main-photo" />
+                    <img src="images/Utkarsh Image.png" alt="Utkarsh Srivastav" class="main-photo" />
                     <div class="img-glow"></div>
                     <div class="about-btns">
-                        <a href="#contact" class="btn">Connect Now</a>
-                        <a href="#portfolio" class="btn-outline">View Projects</a>
+                        <a href="Utkarsh_Srivastav_Resume_MCA.pdf" target="_blank" download="Utkarsh_Srivastav_Resume_MCA.pdf" class="btn download-cv-btn" title="Download Utkarsh Srivastav MCA Resume">
+                            <i class='bx bx-download'></i> Download CV
+                        </a>
+                        <a href="#contact" class="btn-outline">Connect Now</a>
                     </div>
                 </div>
 
                 <div class="about-content">
                     <h3 class="about-subtitle"><span id="typed-about"></span></h3>
                     <p class="about-text">
-                        I am an enthusiastic <span class="highlight">Full Stack Developer</span> with a solid foundation
-                        in the <span class="highlight">Java Ecosystem</span>. I enjoy building functional and
-                        user-friendly web applications by combining modern frontend designs with robust backend logic.
-                        As a quick learner with a passion for problem-solving, I am eager to apply my academic knowledge
-                        to real-world projects and contribute to innovative software solutions.
+                        I am a passionate <span class="highlight">Full Stack Developer</span> and
+                        <span class="highlight">Software Engineer</span> with a strong foundation in
+                        <span class="highlight">Java, Python, React.js, and FastAPI</span>. I enjoy building
+                        functional, AI-powered, and user-friendly web applications by combining modern frontend
+                        interfaces with scalable backend architectures and REST APIs. Backed by hands-on virtual
+                        internship experience, <span class="highlight">620+ LeetCode problems solved</span>, and a
+                        solid grasp of Data Structures, Databases, and Cloud technologies, I am eager to turn complex
+                        problems into reliable, real-world software solutions.
                     </p>
                 </div>
             </div>
 
             <div class="about-grid">
+                <!-- Education Box -->
                 <div class="info-card glass-card">
-                    <i class='bx bxs-graduation'></i>
-                    <h4>Education</h4>
-                    <p>Bachelor Of Computer Application (BCA)</p>
+                    <div class="info-card-header">
+                        <div class="info-icon-box"><i class='bx bxs-graduation'></i></div>
+                        <h4>Education</h4>
+                    </div>
+                    <div class="card-items-wrap">
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">MCA</span>
+                                <span class="status-badge pursuing"><span class="pulse-dot"></span> Pursuing</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-calendar'></i> 2026 – 2028</span>
+                            <p class="item-inst">Shri Ramswaroop Memorial College Of Engineering and Management</p>
+                        </div>
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">BCA</span>
+                                <span class="status-badge completed"><i class='bx bx-check'></i> Completed</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-calendar'></i> 2023 – 2026</span>
+                            <p class="item-inst">Goel Institute Of Higher Studies Mahavidyalaya, Lucknow</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Learning Box -->
                 <div class="info-card glass-card">
-                    <i class='bx bxs-book-content'></i>
-                    <h4>Learning</h4>
-                    <p>Full Stack Web Development</p>
+                    <div class="info-card-header">
+                        <div class="info-icon-box"><i class='bx bxs-book-content'></i></div>
+                        <h4>Learning</h4>
+                    </div>
+                    <div class="card-items-wrap">
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">GenAI &amp; Agentic AI</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-bot'></i> AI Engineering</span>
+                            <p class="item-inst">LLMs, RAG Pipelines, LangChain, FastAPI &amp; Autonomous Agents</p>
+                        </div>
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">Full Stack &amp; Cloud</span>
+                                <span class="status-badge specialization">Core Focus</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-code-alt'></i> Modern Stack</span>
+                            <p class="item-inst">Java, Spring Boot, React.js, Docker &amp; Scalable Microservices</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Credentials Box -->
                 <div class="info-card glass-card">
-                    <i class='bx bxs-award'></i>
-                    <h4>Credentials</h4>
-                    <p>28+ Industry Certs</p>
+                    <div class="info-card-header">
+                        <div class="info-icon-box"><i class='bx bxs-award'></i></div>
+                        <h4>Credentials</h4>
+                    </div>
+                    <div class="card-items-wrap">
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">39+ Industry Certs</span>
+                                <span class="status-badge verified"><i class='bx bxs-check-shield'></i> Verified</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-medal'></i> Global Badges</span>
+                            <p class="item-inst">Oracle, JP Morgan, Walmart Global Tech, Infosys &amp; TCS iON</p>
+                        </div>
+                        <div class="info-sub-item">
+                            <div class="item-header">
+                                <span class="item-title">Technical Mastery</span>
+                                <span class="status-badge verified">Evaluated</span>
+                            </div>
+                            <span class="item-date"><i class='bx bx-trophy'></i> Problem Solving</span>
+                            <p class="item-inst">HackerRank Certified, Core CS Competencies &amp; System Design</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -112,81 +180,121 @@
     <!-- SKILLS SECTION -->
     <section class="skills" id="skills">
         <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-filter-bar" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="skill-filter-btn active" data-filter="all">All</button>
+            <button type="button" class="skill-filter-btn" data-filter="ai-backend">AI &amp; Backend</button>
+            <button type="button" class="skill-filter-btn" data-filter="frontend">Frontend</button>
+            <button type="button" class="skill-filter-btn" data-filter="cloud-devops">Cloud &amp; DevOps</button>
+            <button type="button" class="skill-filter-btn" data-filter="cs-core">CS Core</button>
+        </div>
+
         <div class="skills-container">
-            <!-- Card 1: Java & Backend -->
-            <div class="skill-card glass-card">
+            <!-- Card 1: GenAI & Agentic AI -->
+            <div class="skill-card glass-card" data-category="ai-backend">
+                <div class="skill-icons">
+                    <i class='bx bx-bot'></i>
+                    <i class='bx bx-brain'></i>
+                </div>
+                <h3>GenAI &amp; Agentic AI</h3>
+                <p>Building multimodal AI workflows, RAG pipelines, and intelligent agents using <span class="highlight">Google Gemini Vision</span>, <span class="highlight">LangChain</span>, and <span class="highlight">OpenCV</span>.</p>
+                <div class="skill-tags">
+                    <span>LLMs</span>
+                    <span>LangChain</span>
+                    <span>Gemini Vision</span>
+                    <span>RAG</span>
+                    <span>OpenCV</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+
+            <!-- Card 2: Backend & APIs -->
+            <div class="skill-card glass-card" data-category="ai-backend">
                 <div class="skill-icons">
                     <i class='bx bxl-java'></i>
-                    <i class='bx bxs-cog'></i>
+                    <i class='bx bxl-python'></i>
                 </div>
-                <h3>Java Backend</h3>
-                <p>Expertise in <span class="highlight">Java</span> and <span class="highlight">Springboot</span>.
-                    Building robust, scalable backend architectures and high-performance server logic.</p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
+                <h3>Backend &amp; APIs</h3>
+                <p>Architecting scalable <span class="highlight">REST APIs</span>, microservices, and JWT auth with <span class="highlight">Java</span>, <span class="highlight">Spring Boot</span>, <span class="highlight">Python</span>, <span class="highlight">FastAPI</span>, and <span class="highlight">Node.js</span>.</p>
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>FastAPI</span>
+                    <span>Node.js</span>
+                    <span>JWT</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
             </div>
 
-            <!-- Card 2: Frontend Core -->
-            <div class="skill-card glass-card">
-                <div class="skill-icons">
-                    <i class='bx bxl-html5'></i>
-                    <i class='bx bxl-css3'></i>
-                    <i class='bx bxl-javascript'></i>
-                </div>
-                <h3>Frontend Core</h3>
-                <p>Developing responsive web pages with <span class="highlight">HTML5</span>, <span
-                        class="highlight">CSS3</span>, and <span class="highlight">JavaScript</span>. Focus on clean UI
-                    and seamless UX.</p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
-            </div>
-
-            <!-- Card 3: React & Node.js -->
-            <div class="skill-card glass-card">
+            <!-- Card 3: Frontend Engineering -->
+            <div class="skill-card glass-card" data-category="frontend">
                 <div class="skill-icons">
                     <i class='bx bxl-react'></i>
-                    <i class='bx bxl-nodejs'></i>
+                    <i class='bx bxl-javascript'></i>
                 </div>
-                <h3>React & Node</h3>
-                <p>Implementing dynamic applications using <span class="highlight">ReactJS</span> for frontend and <span
-                        class="highlight">Node/Express</span> for modern web services.</p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
+                <h3>Frontend Engineering</h3>
+                <p>Crafting responsive, high-performance interfaces using <span class="highlight">React.js</span>, <span class="highlight">TypeScript</span>, <span class="highlight">Vite</span>, <span class="highlight">Redux</span>, and modern <span class="highlight">HTML5 / CSS3</span>.</p>
+                <div class="skill-tags">
+                    <span>React.js</span>
+                    <span>TypeScript</span>
+                    <span>Vite</span>
+                    <span>Redux</span>
+                    <span>CSS3</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
             </div>
 
-            <!-- Card 4: Databases -->
-            <div class="skill-card glass-card">
+            <!-- Card 4: Databases & Storage -->
+            <div class="skill-card glass-card" data-category="ai-backend">
                 <div class="skill-icons">
-                    <i class='bx bxs-data'></i>
                     <i class='bx bxl-mongodb'></i>
+                    <i class='bx bxs-data'></i>
                 </div>
                 <h3>Databases</h3>
-                <p>Proficient in <span class="highlight">MySQL</span> and <span class="highlight">MongoDB Atlas</span>.
-                    Designing efficient schemas and managing real-time data flow.</p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
+                <p>Designing efficient schemas and managing real-time data flow across <span class="highlight">MySQL</span>, <span class="highlight">PostgreSQL</span>, <span class="highlight">MongoDB</span>, and <span class="highlight">SQLite</span>.</p>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                    <span>PostgreSQL</span>
+                    <span>MongoDB</span>
+                    <span>SQLite</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
             </div>
 
-            <!-- Card 5: Tools & DevOps -->
-            <div class="skill-card glass-card">
+            <!-- Card 5: Cloud, Docker & DevOps -->
+            <div class="skill-card glass-card" data-category="cloud-devops">
                 <div class="skill-icons">
-                    <i class='bx bxl-git'></i>
-                    <i class='bx bxl-visual-studio'></i>
+                    <i class='bx bxl-docker'></i>
+                    <i class='bx bxl-aws'></i>
                 </div>
-                <h3>Dev Tools</h3>
-                <p>Using <span class="highlight">Git</span>, <span class="highlight">Terminal</span>, and <span
-                        class="highlight">VS Code</span>. Experienced in managing project packages with <span
-                        class="highlight">npm</span> and <span class="highlight">webpack</span>.</p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
+                <h3>Cloud &amp; DevOps</h3>
+                <p>Containerizing and shipping reliable builds with <span class="highlight">Docker</span>, <span class="highlight">GitHub Actions</span>, <span class="highlight">CI/CD</span>, <span class="highlight">AWS (EC2, S3)</span>, and <span class="highlight">Linux</span>.</p>
+                <div class="skill-tags">
+                    <span>Docker</span>
+                    <span>AWS EC2/S3</span>
+                    <span>CI/CD</span>
+                    <span>Git</span>
+                    <span>Linux</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
             </div>
 
-            <!-- Card 6: Inbuilt (Soft Skills) -->
-            <div class="skill-card glass-card">
+            <!-- Card 6: CS Core & Problem Solving -->
+            <div class="skill-card glass-card" data-category="cs-core">
                 <div class="skill-icons">
-                    <i class='bx bx-brain'></i>
-                    <i class='bx bx-time'></i>
+                    <i class='bx bx-code-curly'></i>
+                    <i class='bx bx-trophy'></i>
                 </div>
-                <h3>Professional</h3>
-                <p>Strong focus on <span class="highlight">Problem Solving</span>, <span class="highlight">Time
-                        Management</span>, and <span class="highlight">Collaborative Communication</span> to meet goals.
-                </p>
-                <a href="#portfolio" class="btn skill-btn">Show More</a>
+                <h3>CS Core &amp; DSA</h3>
+                <p>Strong foundation in <span class="highlight">DSA (620+ LeetCode)</span>, <span class="highlight">OOP</span>, <span class="highlight">DBMS</span>, <span class="highlight">OS</span>, <span class="highlight">Computer Networks</span>, and <span class="highlight">Agile/Scrum</span>.</p>
+                <div class="skill-tags">
+                    <span>620+ LeetCode</span>
+                    <span>DSA</span>
+                    <span>OOP</span>
+                    <span>DBMS &amp; OS</span>
+                    <span>Agile</span>
+                </div>
+                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i class='bx bx-right-arrow-alt'></i></a>
             </div>
         </div>
     </section>
@@ -199,7 +307,7 @@
             <div class="portfolio-box glass-card"
                 onclick="window.open('https://med-ai-clinical-decision-support-sy.vercel.app/', '_blank')"
                 style="cursor: pointer;">
-                <img src="medai_dashboard.png" alt="MedAI Clinical Support" />
+                <img src="images/medai_dashboard.png" alt="MedAI Clinical Support" />
                 <div class="portfolio-layer">
                     <div class="project-info">
                         <h4>MedAI Clinical Support</h4>
@@ -214,11 +322,65 @@
                 </div>
             </div>
 
+            <!-- Project 2: GramSetu: Smart Panchayat Governance Platform -->
+            <div class="portfolio-box glass-card"
+                onclick="window.open('https://panchayat-governance-system.vercel.app/login', '_blank')"
+                style="cursor: pointer;">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&auto=format&fit=crop" alt="GramSetu Smart Panchayat Governance Platform" />
+                <div class="portfolio-layer">
+                    <div class="project-info">
+                        <h4>GramSetu: Smart Panchayat</h4>
+                        <p>Bilingual <span class="highlight">AI Rural Governance &amp; AgriTech</span> platform with Crop Doctor, 5km Outbreak Radar, Mandi Rates &amp; Voice Copilot.</p>
+                        <div class="project-tags">
+                            <span>Next.js</span> <span>Gemini AI</span> <span>Supabase</span>
+                        </div>
+                    </div>
+                    <a href="https://panchayat-governance-system.vercel.app/login" target="_blank"
+                        onclick="event.stopPropagation();"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <!-- Project 3: CampusLoop — AI-Powered Campus Platform for Students -->
+            <div class="portfolio-box glass-card"
+                onclick="window.open('https://campus-loop-ai-powered-campus-platf.vercel.app/', '_blank')"
+                style="cursor: pointer;">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop" alt="CampusLoop AI Campus Platform" />
+                <div class="portfolio-layer">
+                    <div class="project-info">
+                        <h4>CampusLoop</h4>
+                        <p>Full-stack <span class="highlight">MERN + AI Campus Platform</span> with Voice AI Interviewer, Exam Notes Generator, Live 20+ LPA Jobs &amp; Socket.IO Chat.</p>
+                        <div class="project-tags">
+                            <span>React 19</span> <span>Express 5</span> <span>Socket.IO</span>
+                        </div>
+                    </div>
+                    <a href="https://campus-loop-ai-powered-campus-platf.vercel.app/" target="_blank"
+                        onclick="event.stopPropagation();"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <!-- Project 4: VenturePulse — AI Startup Idea Validator & Market Intelligence Platform -->
+            <div class="portfolio-box glass-card"
+                onclick="window.open('https://team-pulse-isb-7-3.vercel.app/', '_blank')"
+                style="cursor: pointer;">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop" alt="VenturePulse AI Startup Idea Validator" />
+                <div class="portfolio-layer">
+                    <div class="project-info">
+                        <h4>VenturePulse</h4>
+                        <p>8-Agent <span class="highlight">AI Startup Validator &amp; Market Intelligence</span> platform delivering TAM/SAM/SOM, SWOT &amp; GTM dossiers in under 6s.</p>
+                        <div class="project-tags">
+                            <span>React 19</span> <span>FastAPI</span> <span>Multi-Agent AI</span>
+                        </div>
+                    </div>
+                    <a href="https://team-pulse-isb-7-3.vercel.app/" target="_blank"
+                        onclick="event.stopPropagation();"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
             <!-- Project 2: Autonomous AI Captcha Agent -->
             <div class="portfolio-box glass-card"
                 onclick="window.open('https://sentinel-ai-autonomous-browser-evas.vercel.app', '_blank')"
                 style="cursor: pointer;">
-                <img src="captcha_agent_bg.png" alt="Autonomous AI Captcha Agent" />
+                <img src="images/captcha_agent_bg.png" alt="Autonomous AI Captcha Agent" />
                 <div class="portfolio-layer">
                     <div class="project-info">
                         <h4>Autonomous AI Captcha Agent</h4>
@@ -236,7 +398,7 @@
             <!-- Project 3: SmartCampus: AI-Powered Face Recognition Attendance System -->
             <div class="portfolio-box glass-card"
                 onclick="window.open('https://github.com/UtkarshSrivastav09', '_blank')" style="cursor: pointer;">
-                <img src="smart_campus_bg.png" alt="SmartCampus Face Attendance System" />
+                <img src="images/smart_campus_bg.png" alt="SmartCampus Face Attendance System" />
                 <div class="portfolio-layer">
                     <div class="project-info">
                         <h4>SmartCampus: Face Attendance</h4>
@@ -352,7 +514,7 @@
             <div class="portfolio-box glass-card"
                 onclick="window.open('https://utkarshsrivastav09.github.io/AI-Image-Generator-Using-API/', '_blank')"
                 style="cursor: pointer;">
-                <img src="image_generator_bg.png" alt="AI Image Generator" />
+                <img src="images/image_generator_bg.png" alt="AI Image Generator" />
                 <div class="portfolio-layer">
                     <div class="project-info">
                         <h4>AI Image Generator</h4>
@@ -373,51 +535,75 @@
         <h2 class="heading">Industry <span>Certifications</span></h2>
         <div class="testimonial-wrapper swiper myswiper">
             <div class="testimonial-content swiper-wrapper">
+                <!-- Oracle Multicloud -->
+                <div class="testimonial-slide swiper-slide glass-card">
+                    <img src="images/Oracle Multicloud Certified.jpg" alt="Oracle Multicloud Certified" decoding="async" />
+                    <h3>Oracle</h3>
+                    <p>Multicloud Certified</p>
+                </div>
+                <!-- Cisco Ethical Hacker -->
+                <div class="testimonial-slide swiper-slide glass-card">
+                    <img src="images/Ethical Hacker Certificate - Cisco_page-0001.jpg" alt="Cisco Ethical Hacker" decoding="async" />
+                    <h3>Cisco</h3>
+                    <p>Ethical Hacker Certification</p>
+                </div>
+                <!-- Infosys Springboard 7.0 -->
+                <div class="testimonial-slide swiper-slide glass-card">
+                    <img src="images/Infosys Springboard 7.0 Final Certification_page-0001.jpg" alt="Infosys Springboard 7.0" decoding="async" />
+                    <h3>Infosys Springboard</h3>
+                    <p>Virtual Internship 7.0</p>
+                </div>
+                <!-- AWS -->
+                <div class="testimonial-slide swiper-slide glass-card">
+                    <img src="images/aws job.PNG" alt="AWS Solutions Architecture" decoding="async" />
+                    <h3>AWS</h3>
+                    <p>Solutions Architecture Job Simulation</p>
+                </div>
                 <!-- Oracle -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="Oracle_Asso.jpg" alt="Oracle Associate" />
+                    <img src="images/Oracle_Asso.jpg" alt="Oracle Associate" decoding="async" />
                     <h3>Oracle</h3>
                     <p>Foundations Associate</p>
                 </div>
                 <!-- Walmart -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="Walmart.PNG" alt="Walmart Global Tech" />
+                    <img src="images/Walmart.PNG" alt="Walmart Global Tech" decoding="async" />
                     <h3>Walmart</h3>
                     <p>Global Tech Virtual Experience</p>
                 </div>
                 <!-- JP Morgan -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="JP Morgan.PNG" alt="JP Morgan" />
+                    <img src="images/JP Morgan.PNG" alt="JP Morgan" decoding="async" />
                     <h3>JP Morgan</h3>
                     <p>Software Engineering Virtual Experience</p>
                 </div>
                 <!-- Infosys AI -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="Artificial Intelligence - Infosys Springboard.jpg" alt="Infosys AI" />
+                    <img src="images/Artificial Intelligence - Infosys Springboard.jpg" alt="Infosys AI" decoding="async" />
                     <h3>Infosys</h3>
                     <p>Artificial Intelligence Foundations</p>
                 </div>
                 <!-- McKinsey -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="McKinsey.orgForward20251210 Certificate_page-0001.jpg" alt="McKinsey" />
-                    <h3>McKinsey & Co.</h3>
+                    <img src="images/McKinsey.orgForward20251210 Certificate_page-0001.jpg" alt="McKinsey" decoding="async" />
+                    <h3>McKinsey &amp; Co.</h3>
                     <p>Forward Program Certification</p>
                 </div>
                 <!-- Tata -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="Tata Certificate.jfif" alt="Tata" />
+                    <img src="images/Tata Certificate.jfif" alt="Tata" decoding="async" />
                     <h3>Tata</h3>
                     <p>Technical Intern Certification</p>
                 </div>
                 <!-- TCS iON -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="TCS iON - Young.jpg" alt="TCS iON" />
+                    <img src="images/TCS iON - Young.jpg" alt="TCS iON" decoding="async" />
                     <h3>TCS iON</h3>
                     <p>Young Professional Program</p>
                 </div>
                 <!-- Unstop -->
                 <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="SkyHack Unstop Certificate.jpg" alt="Unstop" />
+                    <img src="images/SkyHack Unstop Certificate.jpg" alt="Unstop" decoding="async" />
                     <h3>Unstop</h3>
                     <p>SkyHack Participant</p>
                 </div>

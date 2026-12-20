@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Skills Matrix & Tech Stack | Utkarsh Srivastav</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="skills.css" />
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
+</head>
+
+<body>
+    <!-- 3D Particle Background & Cyber Grid -->
+    <div id="canvas-container"></div>
+    <div class="cyber-bg-overlay"></div>
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="skills-nav">
+        <a href="index.html#skills" class="back-btn">
+            <i class='bx bx-left-arrow-alt'></i> Back to Portfolio
+        </a>
+
+        <div class="nav-brand">
+            <span class="logo">Port<span>folio</span></span>
+            <span class="nav-divider">/</span>
+            <span class="nav-title">Skills &amp; Tech Arsenal</span>
+        </div>
+
+        <div class="nav-actions">
+            <a href="Utkarsh_Srivastav_Resume_MCA.pdf" class="download-cv-btn" target="_blank" download="Utkarsh_Srivastav_Resume_MCA.pdf" title="Download Utkarsh Srivastav MCA Resume">
+                <i class='bx bx-download'></i> <span>Download CV</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <main class="skills-page-wrapper">
+
+        <!-- TERMINAL HEADER (Exact match with reference image) -->
+        <header class="skills-terminal-header">
+            <div class="cyber-switch-widget" title="Toggle cyber mode">
+                <div class="cyber-orb"></div>
+            </div>
+
+            <h1 class="terminal-title">[ S k i l l s ]</h1>
+
+            <div class="cyber-switch-widget active" title="Toggle cyber mode">
+                <div class="cyber-orb"></div>
+            </div>
+        </header>
+
+        <!-- GRADIENT ACCENT LINE (Cyan to Magenta) -->
+        <div class="cyber-glow-divider"></div>
+
+        <!-- CATEGORIZED CARDS VIEW (Displays on Mobile Devices) -->
+        <section class="categorized-cards-view" id="cardsView">
+            <!-- 1. Programming Languages -->
+            <div class="category-card" data-category="prog">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-code-alt'></i> Programming Languages</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-java" data-skill="java" data-name="Java" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-java-plain"></i></span>
+                        <span>Java</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-javascript" data-skill="javascript" data-name="JavaScript" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-javascript-plain colored"></i></span>
+                        <span>JavaScript</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-python" data-skill="python" data-name="Python" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-python-plain colored"></i></span>
+                        <span>Python</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-typescript" data-skill="typescript" data-name="TypeScript" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-typescript-plain colored"></i></span>
+                        <span>TypeScript</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-c" data-skill="c" data-name="C" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-c-plain colored"></i></span>
+                        <span>C</span>
+                    </div>
+                    <div class="skill-pill badge-php" data-skill="php" data-name="PHP" data-category="prog" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-php-plain colored"></i></span>
+                        <span>PHP</span>
+                    </div>
+                    <div class="skill-pill badge-shell" data-skill="shell" data-name="Shell Script" data-category="prog" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-bash-plain"></i></span>
+                        <span>Shell Script</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Frontend Tools -->
+            <div class="category-card" data-category="front">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-layout'></i> Frontend Tools</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-react" data-skill="react" data-name="React" data-category="front" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-react-original colored"></i></span>
+                        <span>React</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-angular" data-skill="angular" data-name="Angular" data-category="front" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-angularjs-plain"></i></span>
+                        <span>Angular</span>
+                    </div>
+                    <div class="skill-pill badge-tailwind" data-skill="tailwind" data-name="Tailwind CSS" data-category="front" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-tailwindcss-plain colored"></i></span>
+                        <span>Tailwind CSS</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-html5" data-skill="html5" data-name="HTML5" data-category="front" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-html5-plain colored"></i></span>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-pill badge-css3" data-skill="css3" data-name="CSS3" data-category="front" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-css3-plain colored"></i></span>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-pill badge-bootstrap" data-skill="bootstrap" data-name="Bootstrap" data-category="front" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-bootstrap-plain colored"></i></span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="skill-pill badge-jquery" data-skill="jquery" data-name="jQuery" data-category="front" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-jquery-plain colored"></i></span>
+                        <span>jQuery</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Backend Architecture -->
+            <div class="category-card" data-category="back">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-server'></i> Backend Architecture</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-springboot" data-skill="springboot" data-name="Spring Boot" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-spring-plain colored"></i></span>
+                        <span>Spring Boot</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-spring" data-skill="spring" data-name="Spring" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-spring-plain"></i></span>
+                        <span>Spring</span>
+                    </div>
+                    <div class="skill-pill badge-nodejs" data-skill="nodejs" data-name="Nodejs" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-nodejs-plain colored"></i></span>
+                        <span>Nodejs</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-express" data-skill="express" data-name="Express.js" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-express-original"></i></span>
+                        <span>Express.js</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-hibernate" data-skill="hibernate" data-name="Hibernate" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class='bx bx-cube-alt'></i></span>
+                        <span>Hibernate</span>
+                    </div>
+                    <div class="skill-pill badge-django" data-skill="django" data-name="Django" data-category="back" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-django-plain colored"></i></span>
+                        <span>Django</span>
+                    </div>
+                    <div class="skill-pill badge-laravel" data-skill="laravel" data-name="Laravel" data-category="back" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-laravel-plain colored"></i></span>
+                        <span>Laravel</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Data & Databases -->
+            <div class="category-card" data-category="data">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-data'></i> Data &amp; Databases</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-sql" data-skill="sql" data-name="SQL" data-category="data" data-demand="high">
+                        <span class="badge-icon"><i class='bx bx-data'></i></span>
+                        <span>SQL</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-mysql" data-skill="mysql" data-name="MySQL" data-category="data" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-mysql-plain colored"></i></span>
+                        <span>MySQL</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-mongodb" data-skill="mongodb" data-name="MongoDB" data-category="data" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-mongodb-plain colored"></i></span>
+                        <span>MongoDB</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-sqlite" data-skill="sqlite" data-name="Sqlite" data-category="data" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-sqlite-plain colored"></i></span>
+                        <span>Sqlite</span>
+                    </div>
+                    <div class="skill-pill badge-json" data-skill="json" data-name="JSON" data-category="data" data-demand="high">
+                        <span class="badge-icon"><i class='bx bx-code-curly'></i></span>
+                        <span>JSON</span>
+                    </div>
+                    <div class="skill-pill badge-talend" data-skill="talend" data-name="Talend" data-category="data" data-demand="med">
+                        <span class="badge-icon"><i class='bx bx-transfer-alt'></i></span>
+                        <span>Talend</span>
+                    </div>
+                    <div class="skill-pill badge-r" data-skill="r" data-name="R" data-category="data" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-r-plain colored"></i></span>
+                        <span>R</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. IDEs & Software -->
+            <div class="category-card" data-category="ide">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-desktop'></i> IDEs &amp; Software</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-intellij" data-skill="intellij" data-name="IntelliJ IDEA" data-category="ide" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-intellij-plain colored"></i></span>
+                        <span>IntelliJ IDEA</span>
+                    </div>
+                    <div class="skill-pill badge-vscode" data-skill="vscode" data-name="Visual Studio Code" data-category="ide" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-vscode-plain colored"></i></span>
+                        <span>Visual Studio Code</span>
+                    </div>
+                    <div class="skill-pill badge-postman" data-skill="postman" data-name="Postman" data-category="ide" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-postman-plain colored"></i></span>
+                        <span>Postman</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-android" data-skill="android" data-name="Android Studio" data-category="ide" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-androidstudio-plain colored"></i></span>
+                        <span>Android Studio</span>
+                    </div>
+                    <div class="skill-pill badge-jupyter" data-skill="jupyter" data-name="Jupyter" data-category="ide" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-jupyter-plain colored"></i></span>
+                        <span>Jupyter</span>
+                    </div>
+                    <div class="skill-pill badge-eclipse" data-skill="eclipse" data-name="Eclipse" data-category="ide" data-demand="med">
+                        <span class="badge-icon"><i class='bx bxs-circle-half'></i></span>
+                        <span>Eclipse</span>
+                    </div>
+                    <div class="skill-pill badge-office" data-skill="office" data-name="Microsoft Office" data-category="ide" data-demand="med">
+                        <span class="badge-icon"><i class='bx bxl-microsoft'></i></span>
+                        <span>Microsoft Office</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Other Tools & DevOps -->
+            <div class="category-card" data-category="tools">
+                <div class="category-header">
+                    <div class="category-title"><i class='bx bx-wrench'></i> Other Tools &amp; DevOps</div>
+                    <span class="category-badge-count">7 Skills</span>
+                </div>
+                <div class="category-skills-grid">
+                    <div class="skill-pill badge-git" data-skill="git" data-name="Git" data-category="tools" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-git-plain colored"></i></span>
+                        <span>Git</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-github" data-skill="github" data-name="GitHub" data-category="tools" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-github-original"></i></span>
+                        <span>GitHub</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-ubuntu" data-skill="ubuntu" data-name="Ubuntu" data-category="tools" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-ubuntu-plain colored"></i></span>
+                        <span>Ubuntu</span>
+                        <span class="demand-indicator" title="High Demand">🔥</span>
+                    </div>
+                    <div class="skill-pill badge-reactnative" data-skill="reactnative" data-name="React Native" data-category="tools" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-react-original colored"></i></span>
+                        <span>React Native</span>
+                    </div>
+                    <div class="skill-pill badge-selenium" data-skill="selenium" data-name="Selenium" data-category="tools" data-demand="high">
+                        <span class="badge-icon"><i class="devicon-selenium-original colored"></i></span>
+                        <span>Selenium</span>
+                    </div>
+                    <div class="skill-pill badge-powershell" data-skill="powershell" data-name="Powershell" data-category="tools" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-powershell-plain colored"></i></span>
+                        <span>Powershell</span>
+                    </div>
+                    <div class="skill-pill badge-wordpress" data-skill="wordpress" data-name="WordPress" data-category="tools" data-demand="med">
+                        <span class="badge-icon"><i class="devicon-wordpress-plain colored"></i></span>
+                        <span>WordPress</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS MATRIX TABLE (Displays on Desktop & Tablet Screens) -->
+        <section class="matrix-table-container" id="tableView">
+            <table class="matrix-table">
+                <thead>
+                    <tr>
+                        <th><i class='bx bx-code-alt'></i> Programming Languages</th>
+                        <th><i class='bx bx-layout'></i> Frontend Tools</th>
+                        <th><i class='bx bx-server'></i> Backend Architecture</th>
+                        <th><i class='bx bx-data'></i> Data &amp; Databases</th>
+                        <th><i class='bx bx-desktop'></i> IDEs &amp; Software</th>
+                        <th><i class='bx bx-wrench'></i> Other Tools &amp; DevOps</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- ROW 1 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-java" data-skill="java" data-name="Java" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-java-plain"></i></span>
+                                <span>Java</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-angular" data-skill="angular" data-name="Angular" data-category="front" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-angularjs-plain"></i></span>
+                                <span>Angular</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-springboot" data-skill="springboot" data-name="Spring Boot" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-spring-plain colored"></i></span>
+                                <span>Spring Boot</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-sql" data-skill="sql" data-name="SQL" data-category="data" data-demand="high">
+                                <span class="badge-icon"><i class='bx bx-data'></i></span>
+                                <span>SQL</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-intellij" data-skill="intellij" data-name="IntelliJ IDEA" data-category="ide" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-intellij-plain colored"></i></span>
+                                <span>IntelliJ IDEA</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-reactnative" data-skill="reactnative" data-name="React Native" data-category="tools" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-react-original colored"></i></span>
+                                <span>React Native</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 2 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-javascript" data-skill="javascript" data-name="JavaScript" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-javascript-plain colored"></i></span>
+                                <span>JavaScript</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-react" data-skill="react" data-name="React" data-category="front" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-react-original colored"></i></span>
+                                <span>React</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-spring" data-skill="spring" data-name="Spring" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-spring-plain"></i></span>
+                                <span>Spring</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-mysql" data-skill="mysql" data-name="MySQL" data-category="data" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-mysql-plain colored"></i></span>
+                                <span>MySQL</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-vscode" data-skill="vscode" data-name="Visual Studio Code" data-category="ide" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-vscode-plain colored"></i></span>
+                                <span>Visual Studio Code</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-git" data-skill="git" data-name="Git" data-category="tools" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-git-plain colored"></i></span>
+                                <span>Git</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 3 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-python" data-skill="python" data-name="Python" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-python-plain colored"></i></span>
+                                <span>Python</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-css3" data-skill="css3" data-name="CSS3" data-category="front" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-css3-plain colored"></i></span>
+                                <span>CSS3</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-nodejs" data-skill="nodejs" data-name="Nodejs" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-nodejs-plain colored"></i></span>
+                                <span>Nodejs</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-mongodb" data-skill="mongodb" data-name="MongoDB" data-category="data" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-mongodb-plain colored"></i></span>
+                                <span>MongoDB</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-android" data-skill="android" data-name="Android Studio" data-category="ide" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-androidstudio-plain colored"></i></span>
+                                <span>Android Studio</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-github" data-skill="github" data-name="GitHub" data-category="tools" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-github-original"></i></span>
+                                <span>GitHub</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 4 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-php" data-skill="php" data-name="PHP" data-category="prog" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-php-plain colored"></i></span>
+                                <span>PHP</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-bootstrap" data-skill="bootstrap" data-name="Bootstrap" data-category="front" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-bootstrap-plain colored"></i></span>
+                                <span>Bootstrap</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-laravel" data-skill="laravel" data-name="Laravel" data-category="back" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-laravel-plain colored"></i></span>
+                                <span>Laravel</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-sqlite" data-skill="sqlite" data-name="Sqlite" data-category="data" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-sqlite-plain colored"></i></span>
+                                <span>Sqlite</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-jupyter" data-skill="jupyter" data-name="Jupyter" data-category="ide" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-jupyter-plain colored"></i></span>
+                                <span>Jupyter</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-wordpress" data-skill="wordpress" data-name="WordPress" data-category="tools" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-wordpress-plain colored"></i></span>
+                                <span>WordPress</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 5 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-c" data-skill="c" data-name="C" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-c-plain colored"></i></span>
+                                <span>C</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-html5" data-skill="html5" data-name="HTML5" data-category="front" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-html5-plain colored"></i></span>
+                                <span>HTML5</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-express" data-skill="express" data-name="Express.js" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-express-original"></i></span>
+                                <span>Express.js</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-talend" data-skill="talend" data-name="Talend" data-category="data" data-demand="med">
+                                <span class="badge-icon"><i class='bx bx-transfer-alt'></i></span>
+                                <span>Talend</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-office" data-skill="office" data-name="Microsoft Office" data-category="ide" data-demand="med">
+                                <span class="badge-icon"><i class='bx bxl-microsoft'></i></span>
+                                <span>Microsoft Office</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-ubuntu" data-skill="ubuntu" data-name="Ubuntu" data-category="tools" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-ubuntu-plain colored"></i></span>
+                                <span>Ubuntu</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 6 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-typescript" data-skill="typescript" data-name="TypeScript" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-typescript-plain colored"></i></span>
+                                <span>TypeScript</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-jquery" data-skill="jquery" data-name="jQuery" data-category="front" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-jquery-plain colored"></i></span>
+                                <span>jQuery</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-hibernate" data-skill="hibernate" data-name="Hibernate" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class='bx bx-cube-alt'></i></span>
+                                <span>Hibernate</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-r" data-skill="r" data-name="R" data-category="data" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-r-plain colored"></i></span>
+                                <span>R</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-postman" data-skill="postman" data-name="Postman" data-category="ide" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-postman-plain colored"></i></span>
+                                <span>Postman</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-selenium" data-skill="selenium" data-name="Selenium" data-category="tools" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-selenium-original colored"></i></span>
+                                <span>Selenium</span>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- ROW 7 -->
+                    <tr>
+                        <td>
+                            <div class="skill-pill badge-shell" data-skill="shell" data-name="Shell Script" data-category="prog" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-bash-plain"></i></span>
+                                <span>Shell Script</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-tailwind" data-skill="tailwind" data-name="Tailwind CSS" data-category="front" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-tailwindcss-plain colored"></i></span>
+                                <span>Tailwind CSS</span>
+                                <span class="demand-indicator" title="High Demand">🔥</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-django" data-skill="django" data-name="Django" data-category="back" data-demand="high">
+                                <span class="badge-icon"><i class="devicon-django-plain colored"></i></span>
+                                <span>Django</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-json" data-skill="json" data-name="JSON" data-category="data" data-demand="high">
+                                <span class="badge-icon"><i class='bx bx-code-curly'></i></span>
+                                <span>JSON</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-eclipse" data-skill="eclipse" data-name="Eclipse" data-category="ide" data-demand="med">
+                                <span class="badge-icon"><i class='bx bxs-circle-half'></i></span>
+                                <span>Eclipse</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="skill-pill badge-powershell" data-skill="powershell" data-name="Powershell" data-category="tools" data-demand="med">
+                                <span class="badge-icon"><i class="devicon-powershell-plain colored"></i></span>
+                                <span>Powershell</span>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- INTERACTIVE SKILL DETAIL MODAL -->
+    <div class="skill-modal-overlay" id="skillModalOverlay">
+        <div class="skill-modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+
+            <div class="modal-header-top">
+                <div id="modalBadgeWrap" class="modal-skill-badge badge-java">
+                    <span class="badge-icon"><i class="devicon-java-plain"></i></span>
+                    <span id="modalSkillName">Java</span>
+                </div>
+                <div>
+                    <div class="modal-meta-title" id="modalCategory">Programming Languages</div>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-row">
+                    <span class="modal-label">INDUSTRY DEMAND:</span>
+                    <span class="modal-val" id="modalDemand">98% (Enterprise Core)</span>
+                </div>
+
+                <div class="modal-row">
+                    <span class="modal-label">PROFICIENCY & LEVEL:</span>
+                    <span class="modal-val" id="modalLevel">Advanced / Specialization</span>
+                </div>
+
+                <div class="modal-row">
+                    <span class="modal-label">PRACTICAL APPLICATION & PROJECTS:</span>
+                    <span class="modal-val" id="modalProjects">Enterprise backend architectures, Spring Boot Microservices, Object-Oriented Software.</span>
+                </div>
+
+                <div class="modal-row">
+                    <span class="modal-label">CORE ECOSYSTEM & TOPICS:</span>
+                    <div class="modal-tags-container" id="modalTags">
+                        <span class="modal-tag-item">JDK 17/21</span>
+                        <span class="modal-tag-item">Multithreading</span>
+                        <span class="modal-tag-item">JVM Internals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="skills.js"></script>
+</body>
+
+</html>

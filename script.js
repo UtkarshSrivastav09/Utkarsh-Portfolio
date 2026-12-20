@@ -122,12 +122,17 @@ const initInteractions = () => {
         centeredSlides: true,
         slidesPerView: "auto",
         loop: true,
+        speed: 550,
+        observer: true,
+        observeParents: true,
+        watchSlidesProgress: true,
+        touchRatio: 1.15,
         coverflowEffect: {
-            rotate: 15, // Reduced rotation for better mobile viewing
+            rotate: 15,
             stretch: 0,
             depth: 100,
             modifier: 1,
-            slideShadows: true,
+            slideShadows: false,
         },
         pagination: {
             el: ".swiper-pagination",
@@ -135,22 +140,29 @@ const initInteractions = () => {
         },
         breakpoints: {
             320: {
-                slidesPerView: 1,
+                slidesPerView: 1.2,
+                spaceBetween: 14,
                 coverflowEffect: {
-                    rotate: 0, // Flat on small phones
-                    depth: 50,
+                    rotate: 0,
+                    stretch: 0,
+                    depth: 70,
+                    modifier: 1,
+                    slideShadows: false,
                 }
             },
             768: {
                 slidesPerView: 2,
+                spaceBetween: 20,
             },
             1024: {
                 slidesPerView: 3,
+                spaceBetween: 24,
             }
         },
         autoplay: {
-            delay: 2500,
+            delay: 2400,
             disableOnInteraction: false,
+            pauseOnMouseEnter: true,
         }
     });
 
@@ -159,6 +171,32 @@ const initInteractions = () => {
     if (yearSpan) {
         yearSpan.textContent = new Date().getFullYear();
     }
+
+    // Skills Category Filter
+    const skillFilterBtns = document.querySelectorAll('.skill-filter-btn');
+    const skillCards = document.querySelectorAll('.skill-card[data-category]');
+
+    skillFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            skillFilterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filter = btn.getAttribute('data-filter');
+            skillCards.forEach(card => {
+                const match = filter === 'all' || card.getAttribute('data-category') === filter;
+                card.classList.toggle('is-hidden', !match);
+            });
+        });
+    });
+
+    // Explicit Show More New Tab Handler
+    const skillMoreButtons = document.querySelectorAll('.skill-btn, .skill-main-more-btn');
+    skillMoreButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.open('skills.html', '_blank', 'noopener,noreferrer');
+        });
+    });
 };
 
 // --- Initialization ---
