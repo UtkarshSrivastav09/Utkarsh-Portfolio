@@ -1,834 +1,873 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Utkarsh Srivastav | Portfolio</title>
+    <title>Utkarsh Srivastav | Software Engineer &amp; Full Stack Developer</title>
+    <meta name="description"
+        content="Utkarsh Srivastav — Software Engineer, Full Stack Developer, and AI Systems builder. MCA @ SRMCEM, 690+ LeetCode, Infosys Springboard &amp; Edunet Intern." />
 
-    <!-- Libraries -->
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
 </head>
 
 <body>
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="loader-content">
-            <div class="loader-ring"></div>
-            <div class="loader-ring"></div>
-            <div class="loader-ring"></div>
-            <span class="loader-text">Loading...</span>
-        </div>
+    <!-- Hidden SVG Filters for Horizontal Motion Blur -->
+    <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+        <defs id="svgMotionFilters">
+            <filter id="portrait-motion-blur" x="-10%" y="-10%" width="120%" height="120%">
+                <feGaussianBlur id="portrait-blur-node" in="SourceGraphic" stdDeviation="0 0" edgeMode="duplicate" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- Custom Cursor (Desktop) -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true">
+        <span class="cursor-label" id="cursorLabel"></span>
     </div>
 
-    <div id="canvas-container"></div>
+    <!-- HEADER / TOP DOCK -->
+    <header class="site-header" id="siteHeader">
+        <a href="#hero" class="brand-sig" aria-label="Utkarsh Srivastav Home">Utkarsh.</a>
 
-    <!-- HEADER -->
-    <header class="header">
-        <a href="#" class="logo">Port<span>folio</span></a>
-        <i class="bx bx-menu" id="menu-icon"></i>
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#portfolio">Projects</a>
-            <a href="#testimonial">Certificates</a>
-            <a href="#contact">Contact</a>
+        <div class="header-status" id="headerStatus">
+            <span>MCA @ SRMCEM</span>
+            <span class="dot">&middot;</span>
+            <span>Full Stack &amp; AI</span>
+            <span class="dot">&middot;</span>
+            <span>690+ LeetCode</span>
+        </div>
+
+        <nav class="header-dock" aria-label="Primary controls">
+            <a href="#works" class="dock-btn" title="Projects">
+                <i class='bx bx-grid-alt'></i>
+            </a>
+            <a href="#journey" class="dock-btn" title="Journey &amp; Experience">
+                <i class='bx bx-user'></i>
+            </a>
+            <button type="button" class="dock-btn dock-theme-btn" id="themeToggleBtn" title="Toggle Dark / Light Mode"
+                aria-label="Toggle Dark / Light Mode">
+                <i class='bx bx-moon' id="themeIcon"></i>
+                <span class="theme-label" id="themeLabel">DARK</span>
+            </button>
+            <button type="button" class="dock-btn qr-trigger-btn" title="Share Portfolio QR"
+                aria-label="Share Portfolio QR">
+                <i class='bx bx-qr-scan'></i>
+            </button>
         </nav>
     </header>
 
-    <!-- HOME SECTION -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Utkarsh Srivastav</h1>
-            <p>I am a <span id="typed-output" style="color: var(--main-color); font-weight: 600;"></span></p>
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-stage">
+                <div class="hero-portrait-wrap">
+                    <img src="images/utkarsh-profile.jpg" alt="Utkarsh Srivastav" class="hero-portrait" />
+                    <div class="hero-portrait-fade"></div>
+                </div>
 
-            <div class="home-buttons">
-                <a href="https://github.com/UtkarshSrivastav09" target="_blank" class="btn-outline">
-                    <i class='bx bxl-github'></i> GitHub
+                <div class="hero-name-layer">
+                    <div class="handwritten-note hero-note">
+                        <span>built out of 3am code, chai, and 690+ LeetCode problems.</span>
+                        <svg class="curved-arrow" viewBox="0 0 60 44" fill="none" aria-hidden="true">
+                            <path d="M8 4C18 18 32 26 48 36" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" />
+                            <path d="M40 37L50 37L46 28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h1 class="hero-title" id="heroName">Utkarsh Srivastav</h1>
+                </div>
+            </div>
+
+            <div class="hero-bottom-bar">
+                <p class="hero-tagline">
+                    Software Engineer &middot; Full Stack Developer &middot; Building AI-powered web systems.
+                </p>
+                <div class="hero-ctas">
+                    <button type="button" class="editorial-btn primary" id="openResumeModalBtn">
+                        RESUME <span>&darr;</span>
+                    </button>
+                    <a href="#works" class="editorial-btn outline">
+                        WORKS <span>&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCROLL-REVEAL EDITORIAL ABOUT SECTION -->
+        <section class="editorial-section intro-reveal-section" id="intro">
+            <div class="intro-eyebrow">
+                <span class="section-counter">01 &middot; ABOUT ME</span>
+                <span class="handwritten-note">scroll to read &darr;</span>
+            </div>
+            <p class="scroll-color-text intro-big-text" id="scrollStoryText">
+                I am a Software Engineer and Full Stack Developer specializing in Java, Python, React.js, and FastAPI. Currently pursuing my MCA at SRMCEM, Lucknow after a BCA in AI &amp; Machine Learning, I architect scalable web platforms and multi-agent AI systems—proven through internships at Edunet Foundation and Infosys Springboard 7.0, 690+ LeetCode solutions, and national hackathon recognition at SIH 2026 and SRIJAN 2K26.
+            </p>
+            <div class="about-meta-strip">
+                <div class="about-meta-col">
+                    <span class="c-label">EDUCATION</span>
+                    <strong>MCA (2026&ndash;2028) &middot; SRMCEM</strong>
+                    <span>BCA in AI &amp; ML &mdash; 8.5 CGPA</span>
+                </div>
+                <div class="about-meta-col">
+                    <span class="c-label">CORE FOCUS</span>
+                    <strong>Full Stack &amp; Agentic AI</strong>
+                    <span>Java, Spring Boot, FastAPI, React 19</span>
+                </div>
+                <div class="about-meta-col">
+                    <span class="c-label">RECOGNITION</span>
+                    <strong>690+ LeetCode &middot; Rank #3670</strong>
+                    <span>SRIJAN 2K26 Best Innovation &middot; SIH 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="editorial-section" id="works">
+            <div class="section-head">
+                <div class="section-head-left">
+                    <h2>Projects</h2>
+                    <div class="handwritten-note inline-note">
+                        <span>yes, they actually work (not just on localhost).</span>
+                    </div>
+                </div>
+                <span class="section-counter">12 BUILDS</span>
+            </div>
+
+            <div class="projects-list">
+                <!-- 1. MedAI -->
+                <article class="project-row" data-project="medai" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2026 &middot; HEALTH-TECH AI</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>MedAI Clinical Support</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>AI-powered Clinical Decision Support System analyzing chest X-rays alongside patient
+                                vitals and medical history using Google Gemini Vision, RBAC &amp; PDF reporting.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>REACT</span><span>FASTAPI</span><span>GEMINI VISION</span><span>SQLITE</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://med-ai-clinical-decision-support-sy.vercel.app/" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                    <span>&middot;</span>
+                                    <a href="https://github.com/UtkarshSrivastav09" target="_blank"
+                                        onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. GramSetu -->
+                <article class="project-row" data-project="gramsetu" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">OCT 2026 &middot; GOV-TECH / AGRITECH</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>GramSetu: Smart Panchayat</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Bilingual AI rural governance platform featuring a Hindi Voice Copilot, Gemini Crop
+                                Doctor, 5km MapLibre Outbreak Radar, live Mandi rates, and Panchayat works tracking.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>NEXT.JS</span><span>TYPESCRIPT</span><span>GEMINI
+                                        AI</span><span>SUPABASE</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://panchayat-governance-system.vercel.app/login" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                    <span>&middot;</span>
+                                    <a href="https://github.com/UtkarshSrivastav09" target="_blank"
+                                        onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. CampusLoop -->
+                <article class="project-row" data-project="campusloop" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2026 &middot; MERN + AI</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>CampusLoop &mdash; AI Campus Platform</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Full-stack MERN + AI student ecosystem with Voice AI Interviewer, Mermaid Exam Notes
+                                Generator, hourly 20+ LPA job sync, Lost &amp; Found, and Socket.IO + Redis chat.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>REACT 19</span><span>EXPRESS 5</span><span>SOCKET.IO</span><span>REDIS</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://campus-loop-ai-powered-campus-platf.vercel.app/" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                    <span>&middot;</span>
+                                    <a href="https://github.com/UtkarshSrivastav09/CampusLoop---AI-Powered-Campus-Platform-for-Students"
+                                        target="_blank" onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. VenturePulse -->
+                <article class="project-row" data-project="venturepulse" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">NOV 2026 &middot; INFOSYS 7.0</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>VenturePulse &mdash; AI Idea Validator</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>8-agent concurrent market intelligence pipeline computing TAM/SAM/SOM, competitor
+                                matrices, SWOT playbooks, MoSCoW MVP roadmaps, and PDF/JSON dossiers in under 6s.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>REACT 19</span><span>FASTAPI</span><span>MULTI-AGENT AI</span><span>GROQ /
+                                        GEMINI</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://team-pulse-isb-7-3.vercel.app/" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                    <span>&middot;</span>
+                                    <a href="https://github.com/UtkarshSrivastav09" target="_blank"
+                                        onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Autonomous AI Captcha Agent -->
+                <article class="project-row" data-project="captcha" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2026 &middot; VISION AI</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>Autonomous AI Captcha Agent</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Vision AI &amp; browser-automation engine built with React, Node.js, and Gemini API to
+                                analyze and solve complex visual challenges.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>REACT</span><span>NODE.JS</span><span>GEMINI API</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://sentinel-ai-autonomous-browser-evas.vercel.app" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. SmartCampus -->
+                <article class="project-row" data-project="smartcampus" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2026 &middot; COMPUTER VISION</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>SmartCampus: Face Attendance</h3>
+                            <span class="project-arrow">&rarr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Real-time student attendance desktop app powered by Python, OpenCV LBPH face recognition,
+                                SQLite, CSV export, and Matplotlib dashboards.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>PYTHON</span><span>OPENCV</span><span>TKINTER</span><span>SQLITE</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/UtkarshSrivastav09" target="_blank"
+                                        onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Chatbot Using LangChain -->
+                <article class="project-row" data-project="langchain" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2025 &middot; GEN-AI</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>Chatbot-Using-Langchain</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Context-aware conversational agent built using LangChain prompt orchestration, LLMs, and
+                                Streamlit Cloud.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>PYTHON</span><span>LANGCHAIN</span><span>STREAMLIT</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://chatbot-using-langchaingit-zemmrtasbahcwi59wfhdvp.streamlit.app/"
+                                        target="_blank" onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Library Management -->
+                <article class="project-row" data-project="library" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2025 &middot; FULL STACK</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>Library Management System</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>MERN platform for resource tracking, book inventory, issuing logs, and role-based
+                                administrative workflows.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>MERN</span><span>MONGODB</span><span>VERCEL</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://library-management-system-major-pro.vercel.app/" target="_blank"
+                                        onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. P2P File Sharing -->
+                <article class="project-row" data-project="p2p" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2025 &middot; JAVA NETWORKING</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>P2P File Sharing On Local Network</h3>
+                            <span class="project-arrow">&rarr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Secure peer-to-peer binary file transfer system engineered with Java TCP sockets for
+                                local networks.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>JAVA</span><span>SOCKETS</span><span>NETWORKING</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/UtkarshSrivastav09" target="_blank"
+                                        onclick="event.stopPropagation();">CODE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. Hospital Management -->
+                <article class="project-row" data-project="hospital" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2024 &middot; WEB APP</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>Hospital Management Website</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Healthcare solution for managing doctor schedules, patient appointments, and medical
+                                department records.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>FULL STACK</span><span>HEALTHCARE</span><span>UI/UX</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://utkarshsrivastav09.github.io/Full-Stack_Hospital_Website/"
+                                        target="_blank" onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 11. Tour & Tourism -->
+                <article class="project-row" data-project="tourism" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2024 &middot; FRONTEND</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>Tour &amp; Tourism Website</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Responsive travel discovery and destination booking interface crafted for global
+                                exploration.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>HTML5</span><span>CSS3</span><span>JAVASCRIPT</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://utkarshsrivastav09.github.io/Tour_And_Tourism_Website/"
+                                        target="_blank" onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 12. AI Image Generator -->
+                <article class="project-row" data-project="imagegen" data-cursor="VIEW DETAILS">
+                    <div class="project-meta">2024 &middot; REST API</div>
+                    <div class="project-main">
+                        <div class="project-title-line">
+                            <h3>AI Image Generator</h3>
+                            <span class="project-arrow">&nearr;</span>
+                        </div>
+                        <div class="project-expand">
+                            <p>Interactive image search &amp; download web app powered by the Pexels API and Tailwind
+                                CSS.</p>
+                            <div class="project-expand-bottom">
+                                <div class="project-pills">
+                                    <span>HTML</span><span>TAILWIND</span><span>PEXELS API</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://utkarshsrivastav09.github.io/AI-Image-Generator-Using-API/"
+                                        target="_blank" onclick="event.stopPropagation();">LIVE &nearr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- JOURNEY / EXPERIENCE & MILESTONES (SCROLL-DRIVEN S-CURVE TIMELINE) -->
+        <section class="editorial-section journey-section" id="journey">
+            <div class="journey-watermark" aria-hidden="true">journey</div>
+
+            <div class="journey-timeline" id="journeyTimeline">
+                <!-- Center SVG S-Curve -->
+                <svg class="journey-svg" viewBox="0 0 200 1000" preserveAspectRatio="none" aria-hidden="true">
+                    <path id="journeyBasePath"
+                        d="M 100 0 C 180 120, 20 220, 100 340 C 180 460, 20 580, 100 700 C 180 820, 20 910, 100 1000"
+                        fill="none" stroke="var(--border-color)" stroke-width="2" />
+                    <path id="journeyProgressPath"
+                        d="M 100 0 C 180 120, 20 220, 100 340 C 180 460, 20 580, 100 700 C 180 820, 20 910, 100 1000"
+                        fill="none" stroke="var(--accent-color)" stroke-width="3" stroke-linecap="round" />
+                    <circle id="journeyMarker" cx="100" cy="0" r="8" fill="var(--bg-color)" stroke="var(--accent-color)"
+                        stroke-width="3" />
+                </svg>
+
+                <div class="journey-items">
+                    <div class="journey-step left">
+                        <span class="j-date">2023 &ndash; 2026</span>
+                        <h3>BCA in AI &amp; ML</h3>
+                        <p>Goel Institute, Lucknow &mdash; 8.5 CGPA. Built my core foundation in Java, Python, DSA, and
+                            web systems.</p>
+                    </div>
+
+                    <div class="journey-step right">
+                        <span class="j-date">2025</span>
+                        <h3>690+ LeetCode &amp; OpenAI Codex</h3>
+                        <p>Achieved Global Rank #3670 in Weekly Contests and Top 30% among 2,989 participants in OpenAI
+                            Codex Hackathon.</p>
+                    </div>
+
+                    <div class="journey-step left">
+                        <span class="j-date">JUL 2026 &ndash; SEP 2026</span>
+                        <h3>AI Intern &mdash; Edunet Foundation</h3>
+                        <p>IBM SkillsBuild &amp; AICTE. Built AI/ML full-stack software with FastAPI REST APIs,
+                            React.js, and SQL.</p>
+                    </div>
+
+                    <div class="journey-step right">
+                        <span class="j-date">AUG 2026 &ndash; NOV 2026</span>
+                        <h3>Virtual Intern &mdash; Infosys Springboard 7.0</h3>
+                        <p>Engineered VenturePulse, an 8-agent concurrent startup validator using Python, FastAPI, and
+                            React 19.</p>
+                    </div>
+
+                    <div class="journey-step left">
+                        <span class="j-date">OCT 2026</span>
+                        <h3>SRIJAN 2K26 &amp; SIH 2026</h3>
+                        <p>Won <strong>Best Innovation Award</strong> for GramSetu and got shortlisted in Smart India
+                            Hackathon 2026 for Med-AI.</p>
+                        <span class="handwritten-note j-quip">still waiting for my code to work on the first try.</span>
+                    </div>
+
+                    <div class="journey-step right">
+                        <span class="j-date">2026 &ndash; 2028 (NOW)</span>
+                        <h3>MCA @ SRMCEM, Lucknow</h3>
+                        <p>Pursuing Master of Computer Applications while shipping production GenAI &amp; Full-Stack
+                            systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="editorial-section" id="skills">
+            <div class="section-head">
+                <div class="section-head-left">
+                    <h2>Skills</h2>
+                    <div class="handwritten-note inline-note">
+                        <span>yes, I still Google how to center a div.</span>
+                    </div>
+                </div>
+                <a href="skills.html" target="_blank" class="section-counter link-counter">FULL MATRIX &nearr;</a>
+            </div>
+
+            <div class="skills-grid-editorial">
+                <!-- Card 1: Backend & AI -->
+                <div class="skill-box">
+                    <div class="skill-box-head">
+                        <h3>Backend &amp; AI</h3>
+                        <span>07</span>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="s-chip"><i class='bx bxl-java'></i> Java</span>
+                        <span class="s-chip"><i class='bx bxl-python'></i> Python</span>
+                        <span class="s-chip"><i class='bx bx-bolt-circle'></i> FastAPI</span>
+                        <span class="s-chip"><i class='bx bxs-cog'></i> Spring Boot</span>
+                        <span class="s-chip"><i class='bx bxl-nodejs'></i> Node.js</span>
+                        <span class="s-chip"><i class='bx bx-brain'></i> LangChain</span>
+                        <span class="s-chip"><i class='bx bx-bot'></i> Gemini AI</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Frontend & UI -->
+                <div class="skill-box">
+                    <div class="skill-box-head">
+                        <h3>Frontend</h3>
+                        <span>06</span>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="s-chip"><i class='bx bxl-react'></i> React.js</span>
+                        <span class="s-chip"><i class='bx bx-layer'></i> Next.js</span>
+                        <span class="s-chip"><i class='bx bxl-typescript'></i> TypeScript</span>
+                        <span class="s-chip"><i class='bx bxl-javascript'></i> JavaScript</span>
+                        <span class="s-chip"><i class='bx bxl-tailwind-css'></i> Tailwind</span>
+                        <span class="s-chip"><i class='bx bxl-html5'></i> HTML / CSS</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Data & Cloud -->
+                <div class="skill-box">
+                    <div class="skill-box-head">
+                        <h3>Data &amp; Tools</h3>
+                        <span>06</span>
+                    </div>
+                    <div class="skill-chips">
+                        <span class="s-chip"><i class='bx bxs-data'></i> MySQL / SQL</span>
+                        <span class="s-chip"><i class='bx bxl-mongodb'></i> MongoDB</span>
+                        <span class="s-chip"><i class='bx bxl-postgresql'></i> PostgreSQL</span>
+                        <span class="s-chip"><i class='bx bxl-docker'></i> Docker</span>
+                        <span class="s-chip"><i class='bx bxl-aws'></i> AWS</span>
+                        <span class="s-chip"><i class='bx bxl-git'></i> Git &amp; GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION (SCROLL-DRIVEN HORIZONTAL RAIL) -->
+        <section class="certs-rail-section" id="certifications">
+            <div class="certs-sticky-stage">
+                <div class="certs-rail-track" id="certsRailTrack">
+                    <!-- Intro Column -->
+                    <div class="certs-intro-col">
+                        <span class="section-counter">04 &middot; CREDENTIALS</span>
+                        <h2>Certifications<br />&amp; Wins</h2>
+                        <p class="handwritten-note">39+ industry credentials &amp; hackathon wins.</p>
+                        <span class="certs-scroll-cue">SCROLL TO EXPLORE &rarr;</span>
+                    </div>
+
+                    <!-- Certificate Cards -->
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/SRIJAN 2K26 Best Innovation Certificate.png" alt="SRIJAN 2K26 Best Innovation Award" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>SRIJAN 2K26</h4>
+                                <p>Best Innovation Award &mdash; GramSetu</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Utkarsh-SIH-Certificate_page-0001.jpg" alt="Smart India Hackathon 2026" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>SIH 2026</h4>
+                                <p>Smart India Hackathon &mdash; Med-AI</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Oracle Multicloud Certified.jpg" alt="Oracle Multicloud Certified" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Oracle</h4>
+                                <p>Multicloud Certified</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Ethical Hacker Certificate - Cisco_page-0001.jpg" alt="Cisco Ethical Hacker" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Cisco</h4>
+                                <p>Ethical Hacker Certification</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Infosys Springboard 7.0 Final Certification_page-0001.jpg" alt="Infosys Springboard 7.0" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Infosys Springboard</h4>
+                                <p>Virtual Internship 7.0</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/aws job.PNG" alt="AWS Solutions Architecture" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>AWS</h4>
+                                <p>Solutions Architecture Simulation</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Oracle_Asso.jpg" alt="Oracle Foundations Associate" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Oracle</h4>
+                                <p>Foundations Associate</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Walmart.PNG" alt="Walmart Global Tech" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Walmart</h4>
+                                <p>Global Tech Virtual Experience</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/JP Morgan.PNG" alt="JP Morgan" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>JP Morgan</h4>
+                                <p>Software Engineering Simulation</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Artificial Intelligence - Infosys Springboard.jpg" alt="Infosys AI" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Infosys</h4>
+                                <p>Artificial Intelligence Foundations</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/McKinsey.orgForward20251210 Certificate_page-0001.jpg" alt="McKinsey Forward" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>McKinsey &amp; Co.</h4>
+                                <p>Forward Program Certification</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/Tata Certificate.jfif" alt="Tata" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Tata</h4>
+                                <p>Technical Intern Certification</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/TCS iON - Young.jpg" alt="TCS iON" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>TCS iON</h4>
+                                <p>Young Professional Program</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <article class="cert-rail-card" data-cursor="INSPECT">
+                        <div class="cert-rail-img-box">
+                            <img src="images/SkyHack Unstop Certificate.jpg" alt="Unstop SkyHack" decoding="async" />
+                        </div>
+                        <div class="cert-rail-footer">
+                            <div>
+                                <h4>Unstop</h4>
+                                <p>SkyHack Participant</p>
+                            </div>
+                            <span class="cert-inspect-link">INSPECT &nearr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Outro Column -->
+                    <div class="certs-outro-col">
+                        <h3>39+ Verified<br />Credentials</h3>
+                        <svg class="certs-outro-underline" viewBox="0 0 240 22" fill="none" aria-hidden="true">
+                            <path d="M4 12 C 60 4, 180 4, 236 11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                            <path d="M18 18 C 80 12, 165 12, 224 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                        </svg>
+                        <a href="#contact" class="editorial-btn outline">GET IN TOUCH &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & PRE-FOOTER SECTION -->
+        <section class="editorial-section contact-section" id="contact">
+            <div class="section-head">
+                <div class="section-head-left">
+                    <h2>Get In Touch</h2>
+                    <div class="handwritten-note inline-note">
+                        <span>no, I don't bite. I do take internships &amp; roles, though.</span>
+                    </div>
+                </div>
+                <span class="section-counter">LUCKNOW, IN</span>
+            </div>
+
+            <div class="editorial-contact-box">
+                <div class="contact-left-col">
+                    <div class="contact-detail">
+                        <span class="c-label">EMAIL</span>
+                        <a href="mailto:utkarshsrivastav2206@gmail.com">utkarshsrivastav2206@gmail.com</a>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="c-label">PHONE</span>
+                        <a href="tel:+919555091386">+91 9555091386</a>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="c-label">SOCIALS</span>
+                        <div class="c-links">
+                            <a href="https://github.com/UtkarshSrivastav09" target="_blank">GitHub &nearr;</a>
+                            <a href="https://www.linkedin.com/in/utkarsh-srivastav-b433bb33a/" target="_blank">LinkedIn
+                                &nearr;</a>
+                            <button type="button" class="qr-inline-link qr-trigger-btn">Share QR &nearr;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="https://api.web3forms.com/submit" method="POST" class="editorial-form" id="contactForm">
+                    <input type="hidden" name="access_key" value="3df8df0c-44c8-44f4-80aa-610ca8ac49d1" />
+                    <input type="hidden" name="from_name" value="Utkarsh Portfolio" />
+                    <input type="checkbox" name="botcheck" style="display: none;" />
+
+                    <div class="e-form-row">
+                        <input type="text" name="First Name" placeholder="First Name" required />
+                        <input type="text" name="Last Name" placeholder="Last Name" required />
+                    </div>
+                    <div class="e-form-row">
+                        <input type="email" name="Email Address" placeholder="Email Address" required />
+                        <input type="text" name="Phone Number" placeholder="Mobile Number" />
+                    </div>
+                    <input type="text" name="Subject" placeholder="Subject" />
+                    <textarea name="Message" rows="4" placeholder="Your Message" required></textarea>
+
+                    <div class="form-submit-row">
+                        <button type="submit" class="editorial-btn primary" id="contactSubmitBtn">SEND MESSAGE
+                            &rarr;</button>
+                        <div class="form-status-toast" id="formStatusToast" role="status" aria-live="polite"></div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- EDITORIAL FOOTER -->
+    <footer class="editorial-footer">
+        <div class="footer-utility-bar">
+            <div class="footer-nav-links">
+                <a href="#journey">Email
+
                 </a>
-                <a href="https://www.linkedin.com/in/utkarsh-srivastav-b433bb33a/" target="_blank" class="btn-outline">
-                    <i class='bx bxl-linkedin'></i> LinkedIn
-                </a>
-                <a href="mailto:utkarshsrivastav2206@gmail.com" target="_blank" class="btn-outline">
-                    <i class='bx bxs-envelope'></i> Email
-                </a>
-                <button type="button" class="btn-outline qr-trigger-btn">
-                    <i class='bx bx-qr-scan'></i> Share QR
-                </button>
+                <a href="https://github.com/UtkarshSrivastav09" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/utkarsh-srivastav-b433bb33a/" target="_blank">LinkedIn</a>
+                <a href="#contact">Contact Me</a>
+                <a href="#hero">Top &uarr;</a>
             </div>
-
-            <a href="Utkarsh_Srivastav_Resume_MCA.pdf" target="_blank" download="Utkarsh_Srivastav_Resume_MCA.pdf"
-                class="btn download-cv-btn home-cv-btn" title="Download Utkarsh Srivastav MCA Resume">
-                <i class='bx bx-download'></i> Download CV
-            </a>
-        </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span></h2>
-        <div class="about-container">
-            <div class="about-main">
-                <div class="about-img-box">
-                    <img src="images/Utkarsh Image.png" alt="Utkarsh Srivastav" class="main-photo" />
-                    <div class="img-glow"></div>
-                    <div class="about-btns">
-                        <a href="Utkarsh_Srivastav_Resume_MCA.pdf" target="_blank"
-                            download="Utkarsh_Srivastav_Resume_MCA.pdf" class="btn download-cv-btn"
-                            title="Download Utkarsh Srivastav MCA Resume">
-                            <i class='bx bx-download'></i> Download CV
-                        </a>
-                        <a href="#contact" class="btn-outline">Connect Now</a>
-                    </div>
-                </div>
-
-                <div class="about-content">
-                    <h3 class="about-subtitle"><span id="typed-about"></span></h3>
-                    <p class="about-text">
-                        I am a passionate <span class="highlight">Full Stack Developer</span> and
-                        <span class="highlight">Software Engineer</span> with a strong foundation in
-                        <span class="highlight">Java, Python, React.js, and FastAPI</span>. I enjoy building
-                        functional, AI-powered, and user-friendly web applications by combining modern frontend
-                        interfaces with scalable backend architectures and REST APIs. Backed by hands-on virtual
-                        internship experience, <span class="highlight">690+ LeetCode problems solved</span>, and a
-                        solid grasp of Data Structures, Databases, and Cloud technologies, I am eager to turn complex
-                        problems into reliable, real-world software solutions.
-                    </p>
-                </div>
-            </div>
-
-            <div class="about-grid">
-                <!-- Education Box -->
-                <div class="info-card glass-card">
-                    <div class="info-card-header">
-                        <div class="info-icon-box"><i class='bx bxs-graduation'></i></div>
-                        <h4>Education</h4>
-                    </div>
-                    <div class="card-items-wrap">
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">MCA</span>
-                                <span class="status-badge pursuing"><span class="pulse-dot"></span> Pursuing</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-calendar'></i> 2026 – 2028</span>
-                            <p class="item-inst">Shri Ramswaroop Memorial College Of Engineering and Management</p>
-                        </div>
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">BCA</span>
-                                <span class="status-badge completed"><i class='bx bx-check'></i> Completed</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-calendar'></i> 2023 – 2026</span>
-                            <p class="item-inst">Goel Institute Of Higher Studies Mahavidyalaya, Lucknow</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Learning Box -->
-                <div class="info-card glass-card">
-                    <div class="info-card-header">
-                        <div class="info-icon-box"><i class='bx bxs-book-content'></i></div>
-                        <h4>Learning</h4>
-                    </div>
-                    <div class="card-items-wrap">
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">GenAI &amp; Agentic AI</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-bot'></i> AI Engineering</span>
-                            <p class="item-inst">LLMs, RAG Pipelines, LangChain, FastAPI &amp; Autonomous Agents</p>
-                        </div>
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">Full Stack &amp; Cloud</span>
-                                <span class="status-badge specialization">Core Focus</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-code-alt'></i> Modern Stack</span>
-                            <p class="item-inst">Java, Spring Boot, React.js, Docker &amp; Scalable Microservices</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credentials Box -->
-                <div class="info-card glass-card">
-                    <div class="info-card-header">
-                        <div class="info-icon-box"><i class='bx bxs-award'></i></div>
-                        <h4>Credentials</h4>
-                    </div>
-                    <div class="card-items-wrap">
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">39+ Industry Certs</span>
-                                <span class="status-badge verified"><i class='bx bxs-check-shield'></i> Verified</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-medal'></i> Global Badges</span>
-                            <p class="item-inst">Oracle, JP Morgan, Walmart Global Tech, Infosys &amp; TCS iON</p>
-                        </div>
-                        <div class="info-sub-item">
-                            <div class="item-header">
-                                <span class="item-title">Technical Mastery</span>
-                                <span class="status-badge verified">Evaluated</span>
-                            </div>
-                            <span class="item-date"><i class='bx bx-trophy'></i> Problem Solving</span>
-                            <p class="item-inst">HackerRank Certified, Core CS Competencies &amp; System Design</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="footer-right-meta">
+                <span id="liveTimeIST">--:-- IST</span>
+                <span>&middot;</span>
+                <a href="mailto:utkarshsrivastav2206@gmail.com">utkarshsrivastav2206@gmail.com</a>
             </div>
         </div>
-    </section>
 
-    <!-- SKILLS SECTION -->
-    <section class="skills" id="skills">
-        <h2 class="heading">My <span>Skills</span></h2>
-
-        <div class="skills-filter-bar" role="tablist" aria-label="Filter skills by category">
-            <button type="button" class="skill-filter-btn active" data-filter="all">All</button>
-            <button type="button" class="skill-filter-btn" data-filter="ai-backend">AI &amp; Backend</button>
-            <button type="button" class="skill-filter-btn" data-filter="frontend">Frontend</button>
-            <button type="button" class="skill-filter-btn" data-filter="cloud-devops">Cloud &amp; DevOps</button>
-            <button type="button" class="skill-filter-btn" data-filter="cs-core">CS Core</button>
-        </div>
-
-        <div class="skills-container">
-            <!-- Card 1: GenAI & Agentic AI -->
-            <div class="skill-card glass-card" data-category="ai-backend">
-                <div class="skill-icons">
-                    <i class='bx bx-bot'></i>
-                    <i class='bx bx-brain'></i>
-                </div>
-                <h3>GenAI &amp; Agentic AI</h3>
-                <p>Building multimodal AI workflows, RAG pipelines, and intelligent agents using <span
-                        class="highlight">Google Gemini Vision</span>, <span class="highlight">LangChain</span>, and
-                    <span class="highlight">OpenCV</span>.</p>
-                <div class="skill-tags">
-                    <span>LLMs</span>
-                    <span>LangChain</span>
-                    <span>Gemini Vision</span>
-                    <span>RAG</span>
-                    <span>OpenCV</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-
-            <!-- Card 2: Backend & APIs -->
-            <div class="skill-card glass-card" data-category="ai-backend">
-                <div class="skill-icons">
-                    <i class='bx bxl-java'></i>
-                    <i class='bx bxl-python'></i>
-                </div>
-                <h3>Backend &amp; APIs</h3>
-                <p>Architecting scalable <span class="highlight">REST APIs</span>, microservices, and JWT auth with
-                    <span class="highlight">Java</span>, <span class="highlight">Spring Boot</span>, <span
-                        class="highlight">Python</span>, <span class="highlight">FastAPI</span>, and <span
-                        class="highlight">Node.js</span>.</p>
-                <div class="skill-tags">
-                    <span>Java</span>
-                    <span>Spring Boot</span>
-                    <span>FastAPI</span>
-                    <span>Node.js</span>
-                    <span>JWT</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-
-            <!-- Card 3: Frontend Engineering -->
-            <div class="skill-card glass-card" data-category="frontend">
-                <div class="skill-icons">
-                    <i class='bx bxl-react'></i>
-                    <i class='bx bxl-javascript'></i>
-                </div>
-                <h3>Frontend Engineering</h3>
-                <p>Crafting responsive, high-performance interfaces using <span class="highlight">React.js</span>, <span
-                        class="highlight">TypeScript</span>, <span class="highlight">Vite</span>, <span
-                        class="highlight">Redux</span>, and modern <span class="highlight">HTML5 / CSS3</span>.</p>
-                <div class="skill-tags">
-                    <span>React.js</span>
-                    <span>TypeScript</span>
-                    <span>Vite</span>
-                    <span>Redux</span>
-                    <span>CSS3</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-
-            <!-- Card 4: Databases & Storage -->
-            <div class="skill-card glass-card" data-category="ai-backend">
-                <div class="skill-icons">
-                    <i class='bx bxl-mongodb'></i>
-                    <i class='bx bxs-data'></i>
-                </div>
-                <h3>Databases</h3>
-                <p>Designing efficient schemas and managing real-time data flow across <span
-                        class="highlight">MySQL</span>, <span class="highlight">PostgreSQL</span>, <span
-                        class="highlight">MongoDB</span>, and <span class="highlight">SQLite</span>.</p>
-                <div class="skill-tags">
-                    <span>MySQL</span>
-                    <span>PostgreSQL</span>
-                    <span>MongoDB</span>
-                    <span>SQLite</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-
-            <!-- Card 5: Cloud, Docker & DevOps -->
-            <div class="skill-card glass-card" data-category="cloud-devops">
-                <div class="skill-icons">
-                    <i class='bx bxl-docker'></i>
-                    <i class='bx bxl-aws'></i>
-                </div>
-                <h3>Cloud &amp; DevOps</h3>
-                <p>Containerizing and shipping reliable builds with <span class="highlight">Docker</span>, <span
-                        class="highlight">GitHub Actions</span>, <span class="highlight">CI/CD</span>, <span
-                        class="highlight">AWS (EC2, S3)</span>, and <span class="highlight">Linux</span>.</p>
-                <div class="skill-tags">
-                    <span>Docker</span>
-                    <span>AWS EC2/S3</span>
-                    <span>CI/CD</span>
-                    <span>Git</span>
-                    <span>Linux</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-
-            <!-- Card 6: CS Core & Problem Solving -->
-            <div class="skill-card glass-card" data-category="cs-core">
-                <div class="skill-icons">
-                    <i class='bx bx-code-curly'></i>
-                    <i class='bx bx-trophy'></i>
-                </div>
-                <h3>CS Core &amp; DSA</h3>
-                <p>Strong foundation in <span class="highlight">DSA (690+ LeetCode)</span>, <span
-                        class="highlight">OOP</span>, <span class="highlight">DBMS</span>, <span
-                        class="highlight">OS</span>, <span class="highlight">Computer Networks</span>, and <span
-                        class="highlight">Agile/Scrum</span>.</p>
-                <div class="skill-tags">
-                    <span>690+ LeetCode</span>
-                    <span>DSA</span>
-                    <span>OOP</span>
-                    <span>DBMS &amp; OS</span>
-                    <span>Agile</span>
-                </div>
-                <a href="skills.html" target="_blank" class="btn skill-btn">Show More <i
-                        class='bx bx-right-arrow-alt'></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE & MILESTONES SECTION -->
-    <section class="experience" id="experience">
-        <h2 class="heading">Experience &amp; <span>Milestones</span></h2>
-
-        <div class="experience-layout">
-            <!-- Internships Timeline -->
-            <div class="exp-timeline">
-                <div class="exp-card glass-card reveal">
-                    <div class="exp-card-top">
-                        <div class="exp-role-wrap">
-                            <span class="exp-company-badge"><i class='bx bx-chip'></i> Edunet Foundation (IBM
-                                SkillsBuild &amp; AICTE)</span>
-                            <h3>Artificial Intelligence Intern</h3>
-                        </div>
-                        <span class="exp-date"><i class='bx bx-calendar'></i> Jul 2026 &ndash; Sep 2026</span>
-                    </div>
-                    <ul class="exp-points">
-                        <li>Developed AI &amp; Machine Learning software projects focused on real-world application
-                            integration.</li>
-                        <li>Built full-stack web features connecting <span class="highlight">FastAPI REST APIs</span>
-                            with React.js/JavaScript frontends.</li>
-                        <li>Implemented SQL-based data storage and retrieval pipelines for persistent app state.</li>
-                    </ul>
-                    <div class="exp-tags">
-                        <span>Python</span><span>Machine Learning</span><span>FastAPI</span><span>SQL</span>
-                    </div>
-                </div>
-
-                <div class="exp-card glass-card reveal">
-                    <div class="exp-card-top">
-                        <div class="exp-role-wrap">
-                            <span class="exp-company-badge"><i class='bx bx-buildings'></i> Infosys Springboard</span>
-                            <h3>Virtual Intern &mdash; Batch 3 (7.0)</h3>
-                        </div>
-                        <span class="exp-date"><i class='bx bx-calendar'></i> Sep 2026 &ndash; 2026</span>
-                    </div>
-                    <ul class="exp-points">
-                        <li>Built AI-powered multi-agent applications using <span class="highlight">Python, FastAPI,
-                                React.js &amp; Vite</span>.</li>
-                        <li>Implemented autonomous agent workflows and integrated external search/data APIs via REST.
-                        </li>
-                        <li>Collaborated using Git and GitHub branch-based workflows for production delivery.</li>
-                    </ul>
-                    <div class="exp-tags">
-                        <span>Python</span><span>FastAPI</span><span>React.js</span><span>AI Agents</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Competitive & Hackathon Milestones -->
-            <div class="milestones-grid">
-                <div class="milestone-card glass-card reveal">
-                    <div class="milestone-icon"><i class='bx bx-code-alt'></i></div>
-                    <div class="milestone-content">
-                        <span class="milestone-metric">690+</span>
-                        <h4>LeetCode Problems Solved</h4>
-                        <p>Achieved <span class="highlight">Global Rank #3670</span> in Weekly Contests with strong DSA
-                            &amp; algorithmic mastery.</p>
-                    </div>
-                </div>
-
-                <div class="milestone-card glass-card reveal">
-                    <div class="milestone-icon"><i class='bx bx-trophy'></i></div>
-                    <div class="milestone-content">
-                        <span class="milestone-metric">Top 30%</span>
-                        <h4>OpenAI Codex Hackathon</h4>
-                        <p>Ranked in the top 30% among <span class="highlight">2,989 participants</span> in the
-                            NamasteDev hackathon.</p>
-                    </div>
-                </div>
-
-                <div class="milestone-card glass-card reveal">
-                    <div class="milestone-icon"><i class='bx bx-medal'></i></div>
-                    <div class="milestone-content">
-                        <span class="milestone-metric">SIH 2026</span>
-                        <h4>Smart India Hackathon Shortlist</h4>
-                        <p>Shortlisted in the internal round with <span class="highlight">Team Pulse</span> for Med-AI
-                            in MedTech / HealthTech.</p>
-                    </div>
-                </div>
-
-                <div class="milestone-card glass-card reveal">
-                    <div class="milestone-icon"><i class='bx bxs-award'></i></div>
-                    <div class="milestone-content">
-                        <span class="milestone-metric">Best Innovation Award</span>
-                        <h4>SRIJAN 2K26 Hackathon</h4>
-                        <p>Secured the Best Innovation Award with <span class="highlight">E-Gram Warriors</span> for
-                            <span class="highlight">GramSetu</span> at SRMCEM, Lucknow.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PORTFOLIO SECTION -->
-    <section class="portfolio" id="portfolio">
-        <h2 class="heading">Latest <span>Projects</span></h2>
-        <div class="portfolio-container">
-            <!-- Project 1: MedAI Clinical Decision Support System -->
-            <div class="portfolio-box glass-card reveal" data-project="medai" style="cursor: pointer;">
-                <img src="images/medai_dashboard.png" alt="MedAI Clinical Support" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>MedAI Clinical Support</h4>
-                        <p>AI-powered <span class="highlight">Decision Support System</span> analyzing multi-modal
-                            patient and radiology data.</p>
-                        <div class="project-tags">
-                            <span>React</span> <span>AI/ML</span> <span>Healthcare</span>
-                        </div>
-                    </div>
-                    <a href="https://med-ai-clinical-decision-support-sy.vercel.app/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 2: GramSetu: Smart Panchayat Governance Platform -->
-            <div class="portfolio-box glass-card reveal" data-project="gramsetu" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&auto=format&fit=crop"
-                    alt="GramSetu Smart Panchayat Governance Platform" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>GramSetu: Smart Panchayat</h4>
-                        <p>Bilingual <span class="highlight">AI Rural Governance &amp; AgriTech</span> platform with
-                            Crop Doctor, 5km Outbreak Radar, Mandi Rates &amp; Voice Copilot.</p>
-                        <div class="project-tags">
-                            <span>Next.js</span> <span>Gemini AI</span> <span>Supabase</span>
-                        </div>
-                    </div>
-                    <a href="https://panchayat-governance-system.vercel.app/login" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 3: CampusLoop — AI-Powered Campus Platform for Students -->
-            <div class="portfolio-box glass-card reveal" data-project="campusloop" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop"
-                    alt="CampusLoop AI Campus Platform" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>CampusLoop</h4>
-                        <p>Full-stack <span class="highlight">MERN + AI Campus Platform</span> with Voice AI
-                            Interviewer, Exam Notes Generator, Live 20+ LPA Jobs &amp; Socket.IO Chat.</p>
-                        <div class="project-tags">
-                            <span>React 19</span> <span>Express 5</span> <span>Socket.IO</span>
-                        </div>
-                    </div>
-                    <a href="https://campus-loop-ai-powered-campus-platf.vercel.app/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 4: VenturePulse — AI Startup Idea Validator & Market Intelligence Platform -->
-            <div class="portfolio-box glass-card reveal" data-project="venturepulse" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop"
-                    alt="VenturePulse AI Startup Idea Validator" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>VenturePulse</h4>
-                        <p>8-Agent <span class="highlight">AI Startup Validator &amp; Market Intelligence</span>
-                            platform delivering TAM/SAM/SOM, SWOT &amp; GTM dossiers in under 6s.</p>
-                        <div class="project-tags">
-                            <span>React 19</span> <span>FastAPI</span> <span>Multi-Agent AI</span>
-                        </div>
-                    </div>
-                    <a href="https://team-pulse-isb-7-3.vercel.app/" target="_blank" onclick="event.stopPropagation();"
-                        title="Open Live Demo"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 5: Autonomous AI Captcha Agent -->
-            <div class="portfolio-box glass-card reveal" data-project="captcha" style="cursor: pointer;">
-                <img src="images/captcha_agent_bg.png" alt="Autonomous AI Captcha Agent" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>Autonomous AI Captcha Agent</h4>
-                        <p>Enterprise-Grade <span class="highlight">Vision AI & Human-Evasion Engine</span> designed to
-                            solve complex web captchas.</p>
-                        <div class="project-tags">
-                            <span>React</span> <span>Node.js</span> <span>Gemini API</span>
-                        </div>
-                    </div>
-                    <a href="https://sentinel-ai-autonomous-browser-evas.vercel.app" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 6: SmartCampus: AI-Powered Face Recognition Attendance System -->
-            <div class="portfolio-box glass-card reveal" data-project="smartcampus" style="cursor: pointer;">
-                <img src="images/smart_campus_bg.png" alt="SmartCampus Face Attendance System" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>SmartCampus: Face Attendance</h4>
-                        <p>AI-Powered <span class="highlight">Face Recognition Attendance System</span> tracking logs
-                            with OpenCV.</p>
-                        <div class="project-tags">
-                            <span>Python</span> <span>OpenCV</span> <span>Tkinter</span>
-                        </div>
-                    </div>
-                    <a href="https://github.com/UtkarshSrivastav09" target="_blank" onclick="event.stopPropagation();"
-                        title="Open GitHub"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 7: Chatbot-Using-Langchain -->
-            <div class="portfolio-box glass-card reveal" data-project="langchain" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&auto=format&fit=crop"
-                    alt="Chatbot Project" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>Chatbot-Using-Langchain</h4>
-                        <p>Intelligent agent powered by <span class="highlight">LangChain</span> and <span
-                                class="highlight">LLMs</span>.</p>
-                        <div class="project-tags">
-                            <span>Python</span> <span>LangChain</span> <span>AI</span>
-                        </div>
-                    </div>
-                    <a href="https://chatbot-using-langchaingit-zemmrtasbahcwi59wfhdvp.streamlit.app/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 8: Library Management System -->
-            <div class="portfolio-box glass-card reveal" data-project="library" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&auto=format&fit=crop"
-                    alt="Library Project" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>Library Management</h4>
-                        <p>Comprehensive platform for <span class="highlight">Resource Tracking</span> and <span
-                                class="highlight">Book Management</span>.</p>
-                        <div class="project-tags">
-                            <span>MERN</span> <span>Vercel</span> <span>Admin</span>
-                        </div>
-                    </div>
-                    <a href="https://library-management-system-major-pro.vercel.app/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 9: P2P-File-Sharing-On-Local-Network -->
-            <div class="portfolio-box glass-card reveal" data-project="p2p" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop"
-                    alt="Networking Project" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>P2P File Sharing</h4>
-                        <p>Secure peer-to-peer <span class="highlight">Data Transfer</span> system for local networks.
-                        </p>
-                        <div class="project-tags">
-                            <span>Java</span> <span>Networking</span> <span>Sockets</span>
-                        </div>
-                    </div>
-                    <a href="https://github.com/UtkarshSrivastav09" target="_blank" onclick="event.stopPropagation();"
-                        title="Open GitHub"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 10: Hospital mgt system -->
-            <div class="portfolio-box glass-card reveal" data-project="hospital" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&auto=format&fit=crop"
-                    alt="Hospital Project" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>Hospital Management</h4>
-                        <p>Complete <span class="highlight">Healthcare Solution</span> for appointments and patient
-                            records.</p>
-                        <div class="project-tags">
-                            <span>Full Stack</span> <span>Medical</span> <span>UI/UX</span>
-                        </div>
-                    </div>
-                    <a href="https://utkarshsrivastav09.github.io/Full-Stack_Hospital_Website/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 11: Tour & Tourism website -->
-            <div class="portfolio-box glass-card reveal" data-project="tourism" style="cursor: pointer;">
-                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&auto=format&fit=crop"
-                    alt="Tourism Project" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>Tour & Tourism</h4>
-                        <p>Beautifully designed platform for <span class="highlight">Global Exploration</span> and
-                            travel booking.</p>
-                        <div class="project-tags">
-                            <span>Frontend</span> <span>Travel</span> <span>UI/UX</span>
-                        </div>
-                    </div>
-                    <a href="https://utkarshsrivastav09.github.io/Tour_And_Tourism_Website/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <!-- Project 12: AI Image Generator -->
-            <div class="portfolio-box glass-card reveal" data-project="imagegen" style="cursor: pointer;">
-                <img src="images/image_generator_bg.png" alt="AI Image Generator" />
-                <div class="portfolio-layer">
-                    <div class="project-info">
-                        <h4>AI Image Generator</h4>
-                        <p>A modern image generator fetching royalty-free images from the <span class="highlight">Pexels
-                                API</span> in an interactive UI.</p>
-                        <div class="project-tags">
-                            <span>HTML</span> <span>Tailwind</span> <span>JavaScript</span>
-                        </div>
-                    </div>
-                    <a href="https://utkarshsrivastav09.github.io/AI-Image-Generator-Using-API/" target="_blank"
-                        onclick="event.stopPropagation();" title="Open Live Demo"><i
-                            class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CERTIFICATIONS SECTION -->
-    <section class="testimonial" id="testimonial">
-        <h2 class="heading">Industry <span>Certifications</span></h2>
-        <div class="testimonial-wrapper swiper myswiper">
-            <div class="testimonial-content swiper-wrapper">
-                <!-- SRIJAN 2K26 Best Innovation -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/SRIJAN 2K26 Best Innovation Certificate.png" alt="SRIJAN 2K26 Best Innovation Award" decoding="async" />
-                    <h3>SRIJAN 2K26</h3>
-                    <p>Best Innovation Award &mdash; GramSetu</p>
-                </div>
-                <!-- SIH 2026 -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Utkarsh-SIH-Certificate_page-0001.jpg" alt="Smart India Hackathon 2026 Certificate" decoding="async" />
-                    <h3>SIH 2026</h3>
-                    <p>Smart India Hackathon &mdash; Med-AI</p>
-                </div>
-                <!-- Oracle Multicloud -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Oracle Multicloud Certified.jpg" alt="Oracle Multicloud Certified"
-                        decoding="async" />
-                    <h3>Oracle</h3>
-                    <p>Multicloud Certified</p>
-                </div>
-                <!-- Cisco Ethical Hacker -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Ethical Hacker Certificate - Cisco_page-0001.jpg" alt="Cisco Ethical Hacker"
-                        decoding="async" />
-                    <h3>Cisco</h3>
-                    <p>Ethical Hacker Certification</p>
-                </div>
-                <!-- Infosys Springboard 7.0 -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Infosys Springboard 7.0 Final Certification_page-0001.jpg"
-                        alt="Infosys Springboard 7.0" decoding="async" />
-                    <h3>Infosys Springboard</h3>
-                    <p>Virtual Internship 7.0</p>
-                </div>
-                <!-- AWS -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/aws job.PNG" alt="AWS Solutions Architecture" decoding="async" />
-                    <h3>AWS</h3>
-                    <p>Solutions Architecture Job Simulation</p>
-                </div>
-                <!-- Oracle -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Oracle_Asso.jpg" alt="Oracle Associate" decoding="async" />
-                    <h3>Oracle</h3>
-                    <p>Foundations Associate</p>
-                </div>
-                <!-- Walmart -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Walmart.PNG" alt="Walmart Global Tech" decoding="async" />
-                    <h3>Walmart</h3>
-                    <p>Global Tech Virtual Experience</p>
-                </div>
-                <!-- JP Morgan -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/JP Morgan.PNG" alt="JP Morgan" decoding="async" />
-                    <h3>JP Morgan</h3>
-                    <p>Software Engineering Virtual Experience</p>
-                </div>
-                <!-- Infosys AI -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Artificial Intelligence - Infosys Springboard.jpg" alt="Infosys AI"
-                        decoding="async" />
-                    <h3>Infosys</h3>
-                    <p>Artificial Intelligence Foundations</p>
-                </div>
-                <!-- McKinsey -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/McKinsey.orgForward20251210 Certificate_page-0001.jpg" alt="McKinsey"
-                        decoding="async" />
-                    <h3>McKinsey &amp; Co.</h3>
-                    <p>Forward Program Certification</p>
-                </div>
-                <!-- Tata -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/Tata Certificate.jfif" alt="Tata" decoding="async" />
-                    <h3>Tata</h3>
-                    <p>Technical Intern Certification</p>
-                </div>
-                <!-- TCS iON -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/TCS iON - Young.jpg" alt="TCS iON" decoding="async" />
-                    <h3>TCS iON</h3>
-                    <p>Young Professional Program</p>
-                </div>
-                <!-- Unstop -->
-                <div class="testimonial-slide swiper-slide glass-card">
-                    <img src="images/SkyHack Unstop Certificate.jpg" alt="Unstop" decoding="async" />
-                    <h3>Unstop</h3>
-                    <p>SkyHack Participant</p>
-                </div>
-            </div>
-            <div class="swiper-pagination"></div>
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Get In <span>Touch</span></h2>
-        <div class="contact-container glass-card">
-            <div class="contact-info">
-                <div class="info-item">
-                    <i class='bx bxs-envelope'></i>
-                    <div class="info-text">
-                        <h4>Email</h4>
-                        <p>utkarshsrivastav2206@gmail.com</p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <i class='bx bxs-phone'></i>
-                    <div class="info-text">
-                        <h4>Phone</h4>
-                        <p>+91 9555091386</p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <i class='bx bxs-map'></i>
-                    <div class="info-text">
-                        <h4>Location</h4>
-                        <p>Uttar Pradesh, India</p>
-                    </div>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/UtkarshSrivastav09" target="_blank" title="GitHub"><i
-                            class='bx bxl-github'></i></a>
-                    <a href="https://www.linkedin.com/in/utkarsh-srivastav-b433bb33a/" target="_blank"
-                        title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                    <a href="mailto:utkarshsrivastav2206@gmail.com" title="Email"><i class='bx bxs-envelope'></i></a>
-                    <button type="button" class="qr-social-btn qr-trigger-btn" title="Portfolio QR Code" aria-label="Open Portfolio QR Code"><i class='bx bx-qr-scan'></i></button>
-                </div>
-            </div>
-
-            <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contactForm">
-                <input type="hidden" name="access_key" value="3df8df0c-44c8-44f4-80aa-610ca8ac49d1">
-                <input type="hidden" name="from_name" value="Utkarsh Portfolio">
-                <input type="checkbox" name="botcheck" style="display: none;">
-
-                <div class="input-group">
-                    <input type="text" name="First Name" placeholder="First Name" required>
-                    <input type="text" name="Last Name" placeholder="Last Name" required>
-                </div>
-
-                <div class="input-group">
-                    <input type="email" name="Email Address" placeholder="Email Address" required>
-                    <input type="text" name="Phone Number" placeholder="Mobile Number">
-                </div>
-
-                <div class="input-group">
-                    <input type="text" name="Subject" placeholder="Email Subject">
-                </div>
-
-                <textarea name="Message" cols="30" rows="8" placeholder="Your Message" required></textarea>
-
-                <div class="form-submit-row">
-                    <button type="submit" class="btn" id="contactSubmitBtn">Send Message</button>
-                    <div class="form-status-toast" id="formStatusToast" role="status" aria-live="polite"></div>
-                </div>
-            </form>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright &copy; <span id="current-year"></span> by Utkarsh | All Rights Reserved.</p>
-        </div>
-        <div class="footer-greeting">
-            <p>Thanks for visiting! Have a great day! ✨</p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
+        <a href="mailto:utkarshsrivastav2206@gmail.com" class="heroic-say-hi">Say hi.</a>
     </footer>
-
-
 
     <!-- PROJECT DETAILS MODAL -->
     <div class="portfolio-modal-overlay" id="projectModalOverlay" aria-hidden="true">
-        <div class="portfolio-modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+        <div class="portfolio-modal-card" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
             <button type="button" class="pm-close-btn" id="pmCloseBtn"
                 aria-label="Close project details">&times;</button>
             <div class="pm-image-wrap">
@@ -840,10 +879,9 @@
                 <ul class="pm-highlights" id="pmHighlights"></ul>
                 <div class="pm-tags" id="pmTags"></div>
                 <div class="pm-actions">
-                    <a id="pmLiveBtn" href="#" target="_blank" class="btn pm-btn"><i class='bx bx-link-external'></i>
-                        Live Demo</a>
+                    <a id="pmLiveBtn" href="#" target="_blank" class="editorial-btn primary">LIVE DEMO &nearr;</a>
                     <a id="pmGitHubBtn" href="https://github.com/UtkarshSrivastav09" target="_blank"
-                        class="btn-outline pm-btn"><i class='bx bxl-github'></i> GitHub</a>
+                        class="editorial-btn outline">GITHUB &nearr;</a>
                 </div>
             </div>
         </div>
@@ -851,7 +889,7 @@
 
     <!-- CERTIFICATE LIGHTBOX MODAL -->
     <div class="portfolio-modal-overlay" id="certModalOverlay" aria-hidden="true">
-        <div class="cert-modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="cmIssuer">
+        <div class="cert-modal-card" role="dialog" aria-modal="true" aria-labelledby="cmIssuer">
             <button type="button" class="pm-close-btn" id="cmCloseBtn"
                 aria-label="Close certificate preview">&times;</button>
             <img id="cmImage" src="" alt="" />
@@ -862,15 +900,39 @@
         </div>
     </div>
 
+    <!-- FULLSCREEN RESUME MODAL -->
+    <div class="portfolio-modal-overlay" id="resumeModalOverlay" aria-hidden="true">
+        <div class="resume-modal-card" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+            <div class="rm-header">
+                <h3 id="rmTitle"><i class='bx bxs-file-pdf'></i> Utkarsh Srivastav &mdash; MCA Resume</h3>
+                <div class="rm-actions">
+                    <a href="Utkarsh_Srivastav_Resume_MCA.pdf" target="_blank" class="editorial-btn outline sm-btn">OPEN
+                        TAB &nearr;</a>
+                    <a href="Utkarsh_Srivastav_Resume_MCA.pdf" download="Utkarsh_Srivastav_Resume_MCA.pdf"
+                        class="editorial-btn primary sm-btn">DOWNLOAD &darr;</a>
+                    <button type="button" class="pm-close-btn rm-close-btn" id="rmCloseBtn"
+                        aria-label="Close resume modal">&times;</button>
+                </div>
+            </div>
+            <div class="rm-body" id="rmBody">
+                <canvas id="resumeModalCanvas"></canvas>
+                <iframe id="resumeModalFallback" src="Utkarsh_Srivastav_Resume_MCA.pdf#toolbar=0&navpanes=0&view=FitH"
+                    title="Utkarsh Srivastav MCA Resume PDF" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
     <!-- PORTFOLIO QR CODE MODAL -->
     <div class="portfolio-modal-overlay" id="qrModalOverlay" aria-hidden="true">
-        <div class="qr-modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+        <div class="qr-modal-card" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
             <button type="button" class="pm-close-btn" id="qrCloseBtn" aria-label="Close QR modal">&times;</button>
             <span class="qr-badge"><i class='bx bx-scan'></i> Scan or Click to Open</span>
             <h3 id="qrModalTitle">Utkarsh Srivastav &mdash; Portfolio</h3>
-            <p class="qr-subtitle">Share this animated QR card or download it as a PNG for your resume &amp; messages.</p>
+            <p class="qr-subtitle">Share this animated QR card or download it as a PNG for your resume &amp; messages.
+            </p>
 
-            <a href="https://utkarshsrivastav09.github.io/Utkarsh-Portfolio/" target="_blank" class="qr-scanner-frame" id="qrClickableLink" title="Click to open portfolio">
+            <a href="https://utkarshsrivastav09.github.io/Utkarsh-Portfolio/" target="_blank" class="qr-scanner-frame"
+                id="qrClickableLink" title="Click to open portfolio">
                 <span class="qr-corner tl"></span>
                 <span class="qr-corner tr"></span>
                 <span class="qr-corner bl"></span>
@@ -882,17 +944,16 @@
             <div class="qr-url-pill" id="qrUrlText">https://utkarshsrivastav09.github.io/Utkarsh-Portfolio/</div>
 
             <div class="qr-actions">
-                <button type="button" class="btn pm-btn" id="qrDownloadBtn"><i class='bx bx-download'></i> Download QR</button>
-                <button type="button" class="btn-outline pm-btn" id="qrCopyBtn"><i class='bx bx-copy'></i> Copy Link</button>
+                <button type="button" class="editorial-btn primary sm-btn" id="qrDownloadBtn">DOWNLOAD QR
+                    &darr;</button>
+                <button type="button" class="editorial-btn outline sm-btn" id="qrCopyBtn">COPY LINK</button>
             </div>
         </div>
     </div>
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script src="script.js"></script>
 </body>
 
